@@ -1,0 +1,122 @@
+{
+  "store": "SHOPIT",
+  "whatsapp": "584125713457",
+  "bcvRate": 940.77,
+  "updatedAt": "18/12/2026 08:56 PM",
+  "products": [
+    {
+      "id": "bil-tjta-ne",
+      "sku": "BIL-TJTA-NE",
+      "name": "BILLETERA TARJETERO NEGRO",
+      "category": "Accesorio",
+      "priceUsd": 20.0,
+      "stock": 43,
+      "badge": "Disponible",
+      "description": "BILLETERA TARJETERO NEGRO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/BIL-TJTA-NE_1.jpg"
+      ],
+      "variants": [
+        {
+          "label": "Disponible",
+          "stock": 43
+        }
+      ]
+    },
+    {
+      "id": "dia-azu",
+      "sku": "DIA-AZU",
+      "name": "DIADEMA AZUL",
+      "category": "Accesorio",
+      "priceUsd": 14.0,
+      "stock": 4,
+      "badge": "Disponible",
+      "description": "DIADEMA AZUL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/DIA-AZU_1.jpg"
+      ],
+      "variants": [
+        {
+          "label": "Disponible",
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": "dia-gri",
+      "sku": "DIA-GRI",
+      "name": "DIADEMA GRIS",
+      "category": "Accesorio",
+      "priceUsd": 8.0,
+      "stock": 4,
+      "badge": "Disponible",
+      "description": "DIADEMA GRIS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/DIA-GRI_1.jpg"
+      ],
+      "variants": [
+        {
+          "label": "Disponible",
+          "stock": 4
+        }
+      ]
+    },
+    {
+      "id": "lla-gy-am",
+      "sku": "LLA-GY-AM",
+      "name": "LLAVEROS GYM AMARILLO",
+      "category": "Accesorio",
+      "priceUsd": 8.0,
+      "stock": 1,
+      "badge": "Últimas 1",
+      "description": "LLAVEROS GYM AMARILLO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/LLA-GY-AM_1.jpg"
+      ],
+      "variants": [
+        {
+          "label": "Disponible",
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "id": "lla-gy-ro",
+      "sku": "LLA-GY-RO",
+      "name": "LLAVEROS GYM ROSA",
+      "category": "Accesorio",
+      "priceUsd": 7.0,
+      "stock": 2,
+      "badge": "Últimas 2",
+      "description": "LLAVEROS GYM ROSA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/LLA-GY-RO_1.jpg"
+      ],
+      "variants": [
+        {
+          "label": "Disponible",
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "cos-was-az",
+      "sku": "COS-WAS-AZ",
+      "name": "PORTA COSMETICO WASHBAG AZUL",
+      "category": "Belleza",
+      "priceUsd": 9.0,
+      "stock": 9,
+      "badge": "Disponible",
+      "description": "PORTA COSMETICO WASHBAG AZUL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/COS-WAS-AZ_1.jpg"
+      ],
+      "variants": [
+        {
+          "label": "Disponible",
+          "stock": 9
+        }
+      ]
+    }
+  ]
+}
