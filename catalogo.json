@@ -1,78 +1,814 @@
 {
   "store": "SHOPIT",
   "whatsapp": "584125713457",
-  "bcvRate": 940.77,
-  "updatedAt": "18/12/2026 08:56 PM",
+  "bcvRate": 948.97,
+  "updatedAt": "23/12/2026 01:45 PM",
   "products": [
     {
-      "id": "bil-tjta-ne",
-      "sku": "BIL-TJTA-NE",
-      "name": "BILLETERA TARJETERO NEGRO",
+      "id": "billetera-tarjetero",
+      "sku": "BIL",
+      "name": "BILLETERA TARJETERO",
       "category": "Accesorio",
-      "priceUsd": 20.0,
-      "stock": 43,
+      "priceUsd": 17.0,
+      "stock": 133,
       "badge": "Disponible",
-      "description": "BILLETERA TARJETERO NEGRO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "description": "PRUEBA",
       "images": [
-        "./fotos/BIL-TJTA-NE_1.jpg"
+        "./fotos/billetera-tarjetero_c773e39cae.jpg",
+        "./fotos/billetera-tarjetero_079236417a.jpg",
+        "./fotos/billetera-tarjetero_e8ccf8c463.jpg",
+        "./fotos/billetera-tarjetero_ebcfe6c0d9.jpg",
+        "./fotos/billetera-tarjetero_ee23a8b1a0.jpg",
+        "./fotos/billetera-tarjetero_ea7c4cf2de.jpg"
       ],
       "variants": [
         {
+          "label": "AZUL",
+          "stock": 23
+        },
+        {
+          "label": "NARANJA",
+          "stock": 44
+        },
+        {
+          "label": "NEGRO",
+          "stock": 39
+        },
+        {
+          "label": "ROJO",
+          "stock": 27
+        }
+      ]
+    },
+    {
+      "id": "diadema",
+      "sku": "DIA",
+      "name": "DIADEMA",
+      "category": "Accesorio",
+      "priceUsd": 6.16,
+      "stock": 13,
+      "badge": "Disponible",
+      "description": "DIADEMA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "AZUL",
+          "stock": 4
+        },
+        {
+          "label": "GRIS",
+          "stock": 2
+        },
+        {
+          "label": "MORADO",
+          "stock": 4
+        },
+        {
+          "label": "NEGRO",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "id": "porta-cosmetico-washbag",
+      "sku": "COS",
+      "name": "PORTA COSMETICO WASHBAG",
+      "category": "Belleza",
+      "priceUsd": 10.9,
+      "stock": 31,
+      "badge": "Disponible",
+      "description": "PORTA COSMETICO WASHBAG disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "AZUL",
+          "stock": 6
+        },
+        {
+          "label": "BLANCO",
+          "stock": 9
+        },
+        {
+          "label": "NEGRO",
+          "stock": 7
+        },
+        {
+          "label": "ROSA",
+          "stock": 9
+        }
+      ]
+    },
+    {
+      "id": "set-unas-24-pcs",
+      "sku": "SET",
+      "name": "SET UÑAS 24 PCS",
+      "category": "Belleza",
+      "priceUsd": 12.99,
+      "stock": 72,
+      "badge": "Disponible",
+      "description": "SET UÑAS 24 PCS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "NEGRO",
+          "stock": 16
+        },
+        {
+          "label": "ROJO",
+          "stock": 56
+        }
+      ]
+    },
+    {
+      "id": "bolso-natacion",
+      "sku": "BOL",
+      "name": "BOLSO NATACION",
+      "category": "Deporte",
+      "priceUsd": 26.0,
+      "stock": 31,
+      "badge": "Disponible",
+      "description": "BOLSO NATACION disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "AMARILLO",
+          "stock": 1
+        },
+        {
+          "label": "AZUL",
+          "stock": 4
+        },
+        {
+          "label": "GRIS OSCURO",
+          "stock": 10
+        },
+        {
+          "label": "NEGRO",
+          "stock": 8
+        },
+        {
+          "label": "ROSADO",
+          "stock": 2
+        },
+        {
+          "label": "VERDE",
+          "stock": 6
+        }
+      ]
+    },
+    {
+      "id": "guante-ath",
+      "sku": "GU",
+      "name": "GUANTE ATH",
+      "category": "Deporte",
+      "priceUsd": 10.0,
+      "stock": 31,
+      "badge": "Disponible",
+      "description": "GUANTE ATH disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S • GRIS/BLANCO",
+          "stock": 14
+        },
+        {
+          "label": "M • GRIS/BLANCO",
+          "stock": 15
+        },
+        {
+          "label": "M • ROSA/ROSA",
+          "stock": 2
+        }
+      ],
+      "oldPriceUsd": 12.97
+    },
+    {
+      "id": "guante-cayera",
+      "sku": "GUC",
+      "name": "GUANTE CAYERA",
+      "category": "Deporte",
+      "priceUsd": 7.5,
+      "stock": 70,
+      "badge": "Disponible",
+      "description": "GUANTE CAYERA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S • AZUL",
+          "stock": 4
+        },
+        {
+          "label": "S • FUCSIA",
+          "stock": 27
+        },
+        {
+          "label": "M • FUCSIA",
+          "stock": 1
+        },
+        {
+          "label": "M • NEGRO",
+          "stock": 14
+        },
+        {
+          "label": "L • NEGRO",
+          "stock": 17
+        },
+        {
+          "label": "XL • NEGRO",
+          "stock": 7
+        }
+      ],
+      "oldPriceUsd": 7.99
+    },
+    {
+      "id": "guante-grip",
+      "sku": "GUA",
+      "name": "GUANTE GRIP",
+      "category": "Deporte",
+      "priceUsd": 5.0,
+      "stock": 73,
+      "badge": "Disponible",
+      "description": "GUANTE GRIP disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "GRIS",
+          "stock": 12
+        },
+        {
+          "label": "NEGRO",
+          "stock": 48
+        },
+        {
+          "label": "ROSA",
+          "stock": 13
+        }
+      ],
+      "oldPriceUsd": 6.0
+    },
+    {
+      "id": "guante-xxx",
+      "sku": "GUX",
+      "name": "GUANTE XXX",
+      "category": "Deporte",
+      "priceUsd": 6.15,
+      "stock": 369,
+      "badge": "Disponible",
+      "description": "GUANTE XXX disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "M • AZUL",
+          "stock": 20
+        },
+        {
+          "label": "M • FUCSIA",
+          "stock": 85
+        },
+        {
+          "label": "M • NEGRO",
+          "stock": 83
+        },
+        {
+          "label": "M • ROJO",
+          "stock": 127
+        },
+        {
+          "label": "L • FUCSIA",
+          "stock": 35
+        },
+        {
+          "label": "XL • NEGRO",
+          "stock": 19
+        }
+      ]
+    },
+    {
+      "id": "lentes-de-natacion",
+      "sku": "LEN",
+      "name": "LENTES DE NATACION",
+      "category": "Deporte",
+      "priceUsd": 10.5,
+      "stock": 91,
+      "badge": "Disponible",
+      "description": "LENTES DE NATACION disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "AZUL",
+          "stock": 1
+        },
+        {
+          "label": "BLANCOS",
+          "stock": 49
+        },
+        {
+          "label": "NEGRO",
+          "stock": 31
+        },
+        {
+          "label": "ROSA",
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "id": "manga-de-voleibol",
+      "sku": "MA",
+      "name": "MANGA DE VOLEIBOL",
+      "category": "Deporte",
+      "priceUsd": 7.97,
+      "stock": 10,
+      "badge": "Disponible",
+      "description": "MANGA DE VOLEIBOL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S",
+          "stock": 7
+        },
+        {
+          "label": "L",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "id": "pelota-de-boxeo",
+      "sku": "PEL-BOX",
+      "name": "PELOTA DE BOXEO",
+      "category": "Deporte",
+      "priceUsd": 6.97,
+      "stock": 34,
+      "badge": "Disponible",
+      "description": "PELOTA DE BOXEO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
           "label": "Disponible",
+          "stock": 34
+        }
+      ]
+    },
+    {
+      "id": "rodillera-raya-blanca",
+      "sku": "ROD",
+      "name": "RODILLERA RAYA BLANCA",
+      "category": "Deporte",
+      "priceUsd": 6.87,
+      "stock": 116,
+      "badge": "Disponible",
+      "description": "RODILLERA RAYA BLANCA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "XXS",
+          "stock": 44
+        },
+        {
+          "label": "XS",
+          "stock": 12
+        },
+        {
+          "label": "S",
           "stock": 43
+        },
+        {
+          "label": "M",
+          "stock": 17
         }
       ]
     },
     {
-      "id": "dia-azu",
-      "sku": "DIA-AZU",
-      "name": "DIADEMA AZUL",
-      "category": "Accesorio",
-      "priceUsd": 14.0,
-      "stock": 4,
+      "id": "rodillera-sin-raya",
+      "sku": "ROD",
+      "name": "RODILLERA SIN RAYA",
+      "category": "Deporte",
+      "priceUsd": 6.87,
+      "stock": 157,
       "badge": "Disponible",
-      "description": "DIADEMA AZUL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [
-        "./fotos/DIA-AZU_1.jpg"
-      ],
+      "description": "RODILLERA SIN RAYA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "XXS",
+          "stock": 24
+        },
+        {
+          "label": "XS",
+          "stock": 42
+        },
+        {
+          "label": "S",
+          "stock": 76
+        },
+        {
+          "label": "M",
+          "stock": 15
+        }
+      ]
+    },
+    {
+      "id": "rodillera-tortuga",
+      "sku": "ROT",
+      "name": "RODILLERA TORTUGA",
+      "category": "Deporte",
+      "priceUsd": 8.97,
+      "stock": 379,
+      "badge": "Disponible",
+      "description": "RODILLERA TORTUGA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "XS",
+          "stock": 227
+        },
+        {
+          "label": "S",
+          "stock": 132
+        },
+        {
+          "label": "M",
+          "stock": 20
+        }
+      ]
+    },
+    {
+      "id": "straps-gym",
+      "sku": "STR",
+      "name": "STRAPS GYM",
+      "category": "Deporte",
+      "priceUsd": 6.98,
+      "stock": 15,
+      "badge": "Disponible",
+      "description": "STRAPS GYM disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "NEGRO",
+          "stock": 2
+        },
+        {
+          "label": "ROJO",
+          "stock": 12
+        },
+        {
+          "label": "ROSADO",
+          "stock": 1
+        }
+      ]
+    },
+    {
+      "id": "top-deportivo-triangulo",
+      "sku": "TOP-DE-TRI",
+      "name": "TOP DEPORTIVO TRIANGULO",
+      "category": "Ropa",
+      "priceUsd": 9.0,
+      "stock": 31,
+      "badge": "Disponible",
+      "description": "TOP DEPORTIVO TRIANGULO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
       "variants": [
         {
           "label": "Disponible",
-          "stock": 4
+          "stock": 31
         }
       ]
     },
     {
-      "id": "dia-gri",
-      "sku": "DIA-GRI",
-      "name": "DIADEMA GRIS",
-      "category": "Accesorio",
-      "priceUsd": 8.0,
-      "stock": 4,
+      "id": "collarin-perforado",
+      "sku": "COL",
+      "name": "COLLARIN PERFORADO",
+      "category": "Salud",
+      "priceUsd": 10.85,
+      "stock": 24,
       "badge": "Disponible",
-      "description": "DIADEMA GRIS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [
-        "./fotos/DIA-GRI_1.jpg"
-      ],
+      "description": "COLLARIN PERFORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
       "variants": [
         {
-          "label": "Disponible",
+          "label": "AZUL",
           "stock": 4
+        },
+        {
+          "label": "GRIS",
+          "stock": 9
+        },
+        {
+          "label": "NEGRO",
+          "stock": 8
+        },
+        {
+          "label": "ROSA",
+          "stock": 3
+        }
+      ],
+      "oldPriceUsd": 13.97
+    },
+    {
+      "id": "corrector-postura-nino",
+      "sku": "COP",
+      "name": "CORRECTOR POSTURA NIÑO",
+      "category": "Salud",
+      "priceUsd": 14.97,
+      "stock": 15,
+      "badge": "Disponible",
+      "description": "CORRECTOR POSTURA NIÑO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S • AZUL",
+          "stock": 3
+        },
+        {
+          "label": "M • AZUL",
+          "stock": 3
+        },
+        {
+          "label": "M • ROSA",
+          "stock": 1
+        },
+        {
+          "label": "L • AZUL",
+          "stock": 1
+        },
+        {
+          "label": "L • ROSA",
+          "stock": 1
+        },
+        {
+          "label": "XL • AZUL",
+          "stock": 3
+        },
+        {
+          "label": "XL • ROSA",
+          "stock": 3
         }
       ]
     },
     {
-      "id": "lla-gy-am",
-      "sku": "LLA-GY-AM",
-      "name": "LLAVEROS GYM AMARILLO",
-      "category": "Accesorio",
-      "priceUsd": 8.0,
+      "id": "faja-embarazo",
+      "sku": "FAJ",
+      "name": "FAJA EMBARAZO",
+      "category": "Salud",
+      "priceUsd": 11.9,
+      "stock": 45,
+      "badge": "Disponible",
+      "description": "FAJA EMBARAZO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "M • NEGRO",
+          "stock": 10
+        },
+        {
+          "label": "M • PIEL",
+          "stock": 2
+        },
+        {
+          "label": "L • NEGRO",
+          "stock": 7
+        },
+        {
+          "label": "XL • NEGRO",
+          "stock": 9
+        },
+        {
+          "label": "XL • PIEL",
+          "stock": 2
+        },
+        {
+          "label": "XXL • NEGRO",
+          "stock": 12
+        },
+        {
+          "label": "XXL • PIEL",
+          "stock": 3
+        }
+      ]
+    },
+    {
+      "id": "faja-inguinal-doble",
+      "sku": "FAJ",
+      "name": "FAJA INGUINAL DOBLE",
+      "category": "Salud",
+      "priceUsd": 22.97,
+      "stock": 29,
+      "badge": "Disponible",
+      "description": "FAJA INGUINAL DOBLE disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "M",
+          "stock": 9
+        },
+        {
+          "label": "L",
+          "stock": 10
+        },
+        {
+          "label": "XL",
+          "stock": 10
+        }
+      ]
+    },
+    {
+      "id": "faja-inguinal-unilateral",
+      "sku": "FAJ",
+      "name": "FAJA INGUINAL UNILATERAL",
+      "category": "Salud",
+      "priceUsd": 18.0,
+      "stock": 12,
+      "badge": "Disponible",
+      "description": "FAJA INGUINAL UNILATERAL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "BLANCO",
+          "stock": 5
+        },
+        {
+          "label": "NEGRO",
+          "stock": 7
+        }
+      ]
+    },
+    {
+      "id": "faja-lumbar-6-varillas",
+      "sku": "FAL",
+      "name": "FAJA LUMBAR 6 VARILLAS",
+      "category": "Salud",
+      "priceUsd": 22.0,
+      "stock": 27,
+      "badge": "Disponible",
+      "description": "FAJA LUMBAR 6 VARILLAS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S",
+          "stock": 5
+        },
+        {
+          "label": "M",
+          "stock": 4
+        },
+        {
+          "label": "L",
+          "stock": 9
+        },
+        {
+          "label": "XL",
+          "stock": 3
+        },
+        {
+          "label": "XXL",
+          "stock": 4
+        },
+        {
+          "label": "XXXL",
+          "stock": 2
+        }
+      ]
+    },
+    {
+      "id": "faja-post-parto",
+      "sku": "FAJ",
+      "name": "FAJA POST PARTO",
+      "category": "Salud",
+      "priceUsd": 13.0,
+      "stock": 98,
+      "badge": "Disponible",
+      "description": "FAJA POST PARTO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "M • PIEL",
+          "stock": 52
+        },
+        {
+          "label": "L • NEGRO",
+          "stock": 1
+        },
+        {
+          "label": "L • PIEL",
+          "stock": 24
+        },
+        {
+          "label": "XL • NEGRO",
+          "stock": 3
+        },
+        {
+          "label": "XL • PIEL",
+          "stock": 8
+        },
+        {
+          "label": "XXL • NEGRO",
+          "stock": 5
+        },
+        {
+          "label": "XXL • PIEL",
+          "stock": 5
+        }
+      ],
+      "oldPriceUsd": 15.0
+    },
+    {
+      "id": "ferula-pulgar",
+      "sku": "FER",
+      "name": "FERULA PULGAR",
+      "category": "Salud",
+      "priceUsd": 12.0,
+      "stock": 67,
+      "badge": "Disponible",
+      "description": "FERULA PULGAR disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "GRIS",
+          "stock": 16
+        },
+        {
+          "label": "NEGRO",
+          "stock": 13
+        },
+        {
+          "label": "PIEL",
+          "stock": 13
+        },
+        {
+          "label": "ROSA",
+          "stock": 25
+        }
+      ]
+    },
+    {
+      "id": "ferula-tobillo-alta",
+      "sku": "FER",
+      "name": "FERULA TOBILLO ALTA",
+      "category": "Salud",
+      "priceUsd": 16.0,
+      "stock": 24,
+      "badge": "Disponible",
+      "description": "FERULA TOBILLO ALTA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S",
+          "stock": 10
+        },
+        {
+          "label": "M",
+          "stock": 5
+        },
+        {
+          "label": "L",
+          "stock": 9
+        }
+      ]
+    },
+    {
+      "id": "ferula-tobillo-baja",
+      "sku": "FER",
+      "name": "FERULA TOBILLO BAJA",
+      "category": "Salud",
+      "priceUsd": 16.0,
+      "stock": 37,
+      "badge": "Disponible",
+      "description": "FERULA TOBILLO BAJA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S • NEGRO",
+          "stock": 1
+        },
+        {
+          "label": "M • GRIS",
+          "stock": 7
+        },
+        {
+          "label": "M • NEGRO",
+          "stock": 10
+        },
+        {
+          "label": "L • NEGRO",
+          "stock": 14
+        },
+        {
+          "label": "XL • GRIS",
+          "stock": 5
+        }
+      ]
+    },
+    {
+      "id": "rodillera-2-lineas-gris-morado",
+      "sku": "ROD-2-GM",
+      "name": "RODILLERA 2 LINEAS GRIS/MORADO",
+      "category": "Salud",
+      "priceUsd": 10.97,
       "stock": 1,
       "badge": "Últimas 1",
-      "description": "LLAVEROS GYM AMARILLO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [
-        "./fotos/LLA-GY-AM_1.jpg"
-      ],
+      "description": "RODILLERA 2 LINEAS GRIS/MORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
       "variants": [
         {
           "label": "Disponible",
@@ -81,40 +817,23 @@
       ]
     },
     {
-      "id": "lla-gy-ro",
-      "sku": "LLA-GY-RO",
-      "name": "LLAVEROS GYM ROSA",
-      "category": "Accesorio",
-      "priceUsd": 7.0,
-      "stock": 2,
-      "badge": "Últimas 2",
-      "description": "LLAVEROS GYM ROSA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [
-        "./fotos/LLA-GY-RO_1.jpg"
-      ],
-      "variants": [
-        {
-          "label": "Disponible",
-          "stock": 2
-        }
-      ]
-    },
-    {
-      "id": "cos-was-az",
-      "sku": "COS-WAS-AZ",
-      "name": "PORTA COSMETICO WASHBAG AZUL",
-      "category": "Belleza",
-      "priceUsd": 9.0,
-      "stock": 9,
+      "id": "rodillera-bisagra",
+      "sku": "ROD",
+      "name": "RODILLERA BISAGRA",
+      "category": "Salud",
+      "priceUsd": 17.0,
+      "stock": 7,
       "badge": "Disponible",
-      "description": "PORTA COSMETICO WASHBAG AZUL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [
-        "./fotos/COS-WAS-AZ_1.jpg"
-      ],
+      "description": "RODILLERA BISAGRA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
       "variants": [
         {
-          "label": "Disponible",
-          "stock": 9
+          "label": "M",
+          "stock": 6
+        },
+        {
+          "label": "L",
+          "stock": 1
         }
       ]
     }
