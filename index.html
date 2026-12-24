@@ -580,7 +580,7 @@
       padding-bottom: 18px;
     }
 
-    /* Infinite Swipeable Gallery */
+    /* Instagram-Style Finite Smooth Carousel Gallery (v4.6) */
     .gallery-stage {
       position: relative;
       width: 100%;
@@ -588,8 +588,31 @@
       max-height: 410px;
       background: #F8FAFC;
       overflow: hidden;
-      touch-action: pan-y;
       user-select: none;
+    }
+    .gallery-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      overscroll-behavior-x: contain;
+      touch-action: pan-x pan-y;
+    }
+    .gallery-track::-webkit-scrollbar { display: none; }
+    .gallery-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+      background: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
       cursor: zoom-in;
     }
     .gallery-img {
@@ -598,7 +621,6 @@
       object-fit: contain;
       background: #fff;
       display: block;
-      transition: transform .18s ease-out;
       pointer-events: none;
     }
     .gallery-nav {
@@ -622,6 +644,8 @@
     .gallery-nav.next { right: 10px; }
     .gallery-counter {
       position: absolute;
+      z-index: 3;
+      pointer-events: none;
       bottom: 10px;
       right: 10px;
       background: rgba(11, 31, 58, 0.78);
@@ -633,6 +657,7 @@
     }
     .gallery-dots {
       position: absolute;
+      z-index: 3;
       bottom: 12px;
       left: 50%;
       transform: translateX(-50%);
@@ -678,24 +703,62 @@
       padding: 4px 12px 0;
     }
 
-    /* Fullscreen Lightbox */
+    /* Fullscreen Lightbox Carousel */
     .lightbox {
       position: fixed;
       inset: 0;
-      background: rgba(6, 18, 36, 0.94);
+      background: rgba(6, 18, 36, 0.95);
       z-index: 160;
       display: none;
       align-items: center;
       justify-content: center;
-      padding: 18px;
     }
     .lightbox.open { display: flex; }
-    .lightbox img {
-      max-height: 88vh;
+    .lightbox-track {
+      display: flex;
+      width: 100%;
+      height: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      overscroll-behavior-x: contain;
+      touch-action: pan-x;
+    }
+    .lightbox-track::-webkit-scrollbar { display: none; }
+    .lightbox-slide {
+      flex: 0 0 100%;
+      width: 100%;
+      height: 100%;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+    .lightbox-slide img {
+      max-height: 86vh;
       max-width: 94vw;
       object-fit: contain;
       border-radius: 12px;
       background: #fff;
+      pointer-events: auto;
+    }
+    .lightbox-counter {
+      position: fixed;
+      bottom: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: rgba(11, 31, 58, 0.85);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 12px;
+      border-radius: 999px;
+      z-index: 165;
+      pointer-events: none;
     }
     .lightbox-back {
       position: fixed;
@@ -1334,7 +1397,7 @@
       </div>
       <div class="sheet-body" id="pm-body">
         <div class="gallery-stage" id="gallery-stage">
-          <img id="gallery-img" class="gallery-img" src="" alt="" />
+          <div id="gallery-track" class="gallery-track"></div>
           <div id="gallery-noimg" class="card-noimg" style="display:none;">📷</div>
           <button id="gal-prev" class="gallery-nav prev" type="button" onclick="event.stopPropagation();stepGallery(-1)" aria-label="Foto anterior">‹</button>
           <button id="gal-next" class="gallery-nav next" type="button" onclick="event.stopPropagation();stepGallery(1)" aria-label="Foto siguiente">›</button>
@@ -1408,7 +1471,10 @@
         <polyline points="12 19 5 12 12 5"></polyline>
       </svg>
     </button>
-    <img id="lightbox-img" src="" alt="Vista ampliada" onclick="event.stopPropagation()" />
+    <div id="lightbox-track" class="lightbox-track"></div>
+    <button id="lb-prev" class="gallery-nav prev" type="button" onclick="event.stopPropagation();stepLightbox(-1)" aria-label="Foto anterior" style="z-index:165;">‹</button>
+    <button id="lb-next" class="gallery-nav next" type="button" onclick="event.stopPropagation();stepLightbox(1)" aria-label="Foto siguiente" style="z-index:165;">›</button>
+    <div id="lightbox-counter" class="lightbox-counter" style="display:none;">1 / 1</div>
   </div>
 
   <!-- CART MODAL -->
@@ -1976,6 +2042,8 @@
       ov.classList.add('open');
       document.body.style.overflow = 'hidden';
       document.getElementById('pm-body').scrollTop = 0;
+      const gTrack = document.getElementById('gallery-track');
+      if (gTrack) gTrack.scrollLeft = 0;
 
       if (!fromHash) {
         const targetHash = '#p=' + encodeURIComponent(p.id);
@@ -1996,16 +2064,64 @@
       }
     }
 
-    function openLightbox() {
+    function openLightbox(startIdx) {
       if (!activeProduct || !activeProduct.images || !activeProduct.images.length) return;
-      const src = activeProduct.images[activeImgIdx] || activeProduct.images[0];
-      if (!src) return;
-      document.getElementById('lightbox-img').src = src;
-      document.getElementById('lightbox').classList.add('open');
+      const imgs = activeProduct.images;
+      const idx = (typeof startIdx === 'number') ? startIdx : activeImgIdx;
+      activeImgIdx = Math.max(0, Math.min(imgs.length - 1, idx));
+
+      const lb = document.getElementById('lightbox');
+      const lbTrack = document.getElementById('lightbox-track');
+      const lbPrev = document.getElementById('lb-prev');
+      const lbNext = document.getElementById('lb-next');
+      const lbCounter = document.getElementById('lightbox-counter');
+
+      lbTrack.innerHTML = imgs.map((src, i) => `
+        <div class="lightbox-slide" onclick="closeLightbox()">
+          <img src="${esc(src)}" alt="Vista ampliada ${i + 1}" onclick="event.stopPropagation()" draggable="false" />
+        </div>`).join('');
+
+      syncLightboxControls();
+
+      lb.classList.add('open');
+      requestAnimationFrame(() => {
+        lbTrack.scrollLeft = activeImgIdx * lbTrack.clientWidth;
+      });
+    }
+
+    function syncLightboxControls() {
+      const imgs = (activeProduct && Array.isArray(activeProduct.images)) ? activeProduct.images : [];
+      const multi = imgs.length > 1;
+      const lbPrev = document.getElementById('lb-prev');
+      const lbNext = document.getElementById('lb-next');
+      const lbCounter = document.getElementById('lightbox-counter');
+      lbPrev.style.display = (multi && activeImgIdx > 0) ? 'grid' : 'none';
+      lbNext.style.display = (multi && activeImgIdx < imgs.length - 1) ? 'grid' : 'none';
+      lbCounter.style.display = multi ? 'block' : 'none';
+      if (multi) lbCounter.textContent = `${activeImgIdx + 1} / ${imgs.length}`;
+    }
+
+    function stepLightbox(delta) {
+      if (!activeProduct || !activeProduct.images || activeProduct.images.length <= 1) return;
+      const n = activeProduct.images.length;
+      const nextIdx = Math.max(0, Math.min(n - 1, activeImgIdx + delta));
+      if (nextIdx === activeImgIdx) return;
+      activeImgIdx = nextIdx;
+      const lbTrack = document.getElementById('lightbox-track');
+      lbTrack.scrollTo({ left: nextIdx * lbTrack.clientWidth, behavior: 'smooth' });
+      syncLightboxControls();
     }
 
     function closeLightbox() {
-      document.getElementById('lightbox').classList.remove('open');
+      const lb = document.getElementById('lightbox');
+      if (!lb.classList.contains('open')) return;
+      lb.classList.remove('open');
+      // Sync product modal gallery to whatever image user swiped to in lightbox
+      const gTrack = document.getElementById('gallery-track');
+      if (gTrack && gTrack.clientWidth > 0) {
+        gTrack.scrollLeft = activeImgIdx * gTrack.clientWidth;
+      }
+      syncGalleryIndicators(true);
     }
 
     function updateDetailFavBtn() {
@@ -2071,7 +2187,7 @@
 
     function renderGallery() {
       const imgs = (activeProduct && Array.isArray(activeProduct.images)) ? activeProduct.images : [];
-      const imgEl = document.getElementById('gallery-img');
+      const track = document.getElementById('gallery-track');
       const noImgEl = document.getElementById('gallery-noimg');
       const prevBtn = document.getElementById('gal-prev');
       const nextBtn = document.getElementById('gal-next');
@@ -2081,7 +2197,8 @@
       const hint = document.getElementById('zoom-hint');
 
       if (!imgs.length) {
-        imgEl.style.display = 'none';
+        track.style.display = 'none';
+        track.innerHTML = '';
         noImgEl.style.display = 'grid';
         prevBtn.style.display = 'none';
         nextBtn.style.display = 'none';
@@ -2092,21 +2209,24 @@
         return;
       }
 
-      activeImgIdx = ((activeImgIdx % imgs.length) + imgs.length) % imgs.length;
+      activeImgIdx = Math.max(0, Math.min(imgs.length - 1, activeImgIdx));
 
       noImgEl.style.display = 'none';
-      imgEl.style.display = 'block';
-      imgEl.src = imgs[activeImgIdx];
-      imgEl.alt = activeProduct.name || '';
-      hint.style.display = 'block';
+      track.style.display = 'flex';
+      track.innerHTML = imgs.map((src, i) => `
+        <div class="gallery-slide" onclick="openLightbox(${i})">
+          <img class="gallery-img" src="${esc(src)}" alt="${esc(activeProduct.name || '')}" draggable="false" />
+        </div>`).join('');
+      track.scrollLeft = 0;
 
+      hint.style.display = 'block';
       const multi = imgs.length > 1;
-      prevBtn.style.display = multi ? 'grid' : 'none';
-      nextBtn.style.display = multi ? 'grid' : 'none';
+      prevBtn.style.display = (multi && activeImgIdx > 0) ? 'grid' : 'none';
+      nextBtn.style.display = (multi && activeImgIdx < imgs.length - 1) ? 'grid' : 'none';
       counter.style.display = multi ? 'block' : 'none';
       dots.style.display = multi ? 'flex' : 'none';
       hint.textContent = multi
-        ? 'Desliza hacia los lados para ver fotos • Toca para ampliar 🔍'
+        ? 'Desliza las fotos como en Instagram • Toca para ampliar 🔍'
         : 'Toca la imagen para ampliar 🔍';
 
       if (multi) {
@@ -2118,74 +2238,94 @@
           `<img class="gallery-thumb ${i === activeImgIdx ? 'active' : ''}" src="${esc(src)}" alt="" onclick="goGallery(${i})" />`
         ).join('');
       } else {
+        dots.innerHTML = '';
         thumbs.innerHTML = '';
       }
+    }
+
+    function syncGalleryIndicators(scrollThumbs = true) {
+      const imgs = (activeProduct && Array.isArray(activeProduct.images)) ? activeProduct.images : [];
+      const multi = imgs.length > 1;
+      const prevBtn = document.getElementById('gal-prev');
+      const nextBtn = document.getElementById('gal-next');
+      if (prevBtn) prevBtn.style.display = (multi && activeImgIdx > 0) ? 'grid' : 'none';
+      if (nextBtn) nextBtn.style.display = (multi && activeImgIdx < imgs.length - 1) ? 'grid' : 'none';
+      if (!multi) return;
+      document.getElementById('gal-counter').textContent = `${activeImgIdx + 1} / ${imgs.length}`;
+      const dotEls = document.querySelectorAll('#gal-dots .gallery-dot');
+      dotEls.forEach((d, i) => d.classList.toggle('active', i === activeImgIdx));
+      const thumbEls = document.querySelectorAll('#gallery-thumbs .gallery-thumb');
+      thumbEls.forEach((t, i) => {
+        const isAct = i === activeImgIdx;
+        t.classList.toggle('active', isAct);
+        if (isAct && scrollThumbs && typeof t.scrollIntoView === 'function') {
+          try { t.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' }); } catch (e) {}
+        }
+      });
     }
 
     function stepGallery(delta) {
       if (!activeProduct || !activeProduct.images || activeProduct.images.length <= 1) return;
       const n = activeProduct.images.length;
-      activeImgIdx = ((activeImgIdx + delta) % n + n) % n;
-      renderGallery();
+      const nextIdx = Math.max(0, Math.min(n - 1, activeImgIdx + delta));
+      if (nextIdx === activeImgIdx) return;
+      goGallery(nextIdx);
     }
 
     function goGallery(idx) {
-      activeImgIdx = idx;
-      renderGallery();
+      if (!activeProduct || !activeProduct.images || !activeProduct.images.length) return;
+      const n = activeProduct.images.length;
+      activeImgIdx = Math.max(0, Math.min(n - 1, idx));
+      const track = document.getElementById('gallery-track');
+      if (track && track.clientWidth > 0) {
+        track.scrollTo({ left: activeImgIdx * track.clientWidth, behavior: 'smooth' });
+      }
+      syncGalleryIndicators(true);
     }
 
-    (function setupGallerySwipeAndZoom() {
-      const stage = document.getElementById('gallery-stage');
-      const imgEl = document.getElementById('gallery-img');
-      let startX = 0, startY = 0, dx = 0, swiping = false, horizontalLock = null, moved = false;
+    (function setupCarouselScrollSync() {
+      const track = document.getElementById('gallery-track');
+      const lbTrack = document.getElementById('lightbox-track');
+      let rafGallery = null;
+      let rafLb = null;
 
-      stage.addEventListener('touchstart', (e) => {
-        if (!activeProduct || !activeProduct.images || !activeProduct.images.length) return;
-        const t = e.touches[0];
-        startX = t.clientX;
-        startY = t.clientY;
-        dx = 0;
-        moved = false;
-        swiping = activeProduct.images.length > 1;
-        horizontalLock = null;
-        if (swiping) imgEl.style.transition = 'none';
-      }, { passive: true });
-
-      stage.addEventListener('touchmove', (e) => {
-        if (!activeProduct || !activeProduct.images || !activeProduct.images.length) return;
-        const t = e.touches[0];
-        const diffX = t.clientX - startX;
-        const diffY = t.clientY - startY;
-        if (Math.abs(diffX) > 10 || Math.abs(diffY) > 10) moved = true;
-        if (!swiping) return;
-        if (horizontalLock === null && (Math.abs(diffX) > 8 || Math.abs(diffY) > 8)) {
-          horizontalLock = Math.abs(diffX) > Math.abs(diffY);
-        }
-        if (horizontalLock) {
-          dx = diffX;
-          imgEl.style.transform = `translateX(${Math.max(-90, Math.min(90, dx * 0.45))}px)`;
-        }
-      }, { passive: true });
-
-      function finishSwipe() {
-        if (swiping) {
-          swiping = false;
-          imgEl.style.transition = 'transform .18s ease-out';
-          imgEl.style.transform = 'translateX(0)';
-          if (horizontalLock && Math.abs(dx) >= 35) {
-            if (dx < 0) stepGallery(1);
-            else stepGallery(-1);
+      track.addEventListener('scroll', () => {
+        if (!activeProduct || !activeProduct.images || activeProduct.images.length <= 1) return;
+        if (rafGallery) return;
+        rafGallery = requestAnimationFrame(() => {
+          rafGallery = null;
+          const w = track.clientWidth;
+          if (w <= 0) return;
+          const idx = Math.max(0, Math.min(activeProduct.images.length - 1, Math.round(track.scrollLeft / w)));
+          if (idx !== activeImgIdx) {
+            activeImgIdx = idx;
+            syncGalleryIndicators(true);
           }
-        }
-        dx = 0;
-        horizontalLock = null;
-      }
+        });
+      }, { passive: true });
 
-      stage.addEventListener('touchend', finishSwipe, { passive: true });
-      stage.addEventListener('touchcancel', finishSwipe, { passive: true });
-      stage.addEventListener('click', () => {
-        if (!moved) openLightbox();
-        moved = false;
+      lbTrack.addEventListener('scroll', () => {
+        if (!activeProduct || !activeProduct.images || activeProduct.images.length <= 1) return;
+        if (rafLb) return;
+        rafLb = requestAnimationFrame(() => {
+          rafLb = null;
+          const w = lbTrack.clientWidth;
+          if (w <= 0) return;
+          const idx = Math.max(0, Math.min(activeProduct.images.length - 1, Math.round(lbTrack.scrollLeft / w)));
+          if (idx !== activeImgIdx) {
+            activeImgIdx = idx;
+            syncLightboxControls();
+          }
+        });
+      }, { passive: true });
+
+      window.addEventListener('resize', () => {
+        if (!activeProduct || !activeProduct.images || activeProduct.images.length <= 1) return;
+        if (track.clientWidth > 0) track.scrollLeft = activeImgIdx * track.clientWidth;
+        const lb = document.getElementById('lightbox');
+        if (lb.classList.contains('open') && lbTrack.clientWidth > 0) {
+          lbTrack.scrollLeft = activeImgIdx * lbTrack.clientWidth;
+        }
       });
     })();
 
