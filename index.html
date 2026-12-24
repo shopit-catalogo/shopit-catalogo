@@ -1090,6 +1090,142 @@
     }
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
+    
+    /* Volume Discount Styles (v4.3) */
+    .card-vol-tag {
+      margin-top: 3px;
+      font-size: 9.5px;
+      font-weight: 800;
+      color: #92400E;
+      background: #FEF3C7;
+      border: 1px solid #FDE68A;
+      display: inline-block;
+      padding: 2px 6px;
+      border-radius: 999px;
+      align-self: flex-start;
+      max-width: 100%;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .vol-tiers-box {
+      margin-top: 10px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px;
+    }
+    .vol-tiers-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 800;
+      color: var(--navy);
+      margin-bottom: 8px;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .vol-tiers-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 7px;
+    }
+    .vol-tier {
+      background: #fff;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      padding: 7px 5px;
+      text-align: center;
+      cursor: pointer;
+      transition: all .15s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 2px;
+    }
+    .vol-tier:hover { border-color: var(--navy); }
+    .vol-tier.active {
+      border-color: var(--green);
+      background: #F0FDF4;
+      box-shadow: 0 0 0 2px rgba(22, 163, 74, 0.16);
+    }
+    .vol-tier-qty {
+      font-size: 10.5px;
+      font-weight: 800;
+      color: var(--navy);
+    }
+    .vol-tier-price {
+      font-size: 13.5px;
+      font-weight: 900;
+      color: var(--red);
+    }
+    .vol-tier.active .vol-tier-price { color: var(--green-dark); }
+    .vol-tier-sub {
+      font-size: 9.5px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .vol-tier-pill {
+      font-size: 9.5px;
+      font-weight: 900;
+      padding: 1px 6px;
+      border-radius: 999px;
+      background: #DCFCE7;
+      color: #166534;
+    }
+    .vol-tiers-note {
+      margin-top: 7px;
+      font-size: 11px;
+      color: var(--muted);
+      text-align: center;
+      font-weight: 600;
+    }
+    .detail-vol-active {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 800;
+      color: #166534;
+      background: #DCFCE7;
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-top: 4px;
+    }
+    .cart-disc-badge {
+      display: inline-block;
+      font-size: 10px;
+      font-weight: 800;
+      background: #DCFCE7;
+      color: #166534;
+      padding: 1px 6px;
+      border-radius: 999px;
+      margin-left: 5px;
+      vertical-align: middle;
+    }
+    .cart-nudge {
+      font-size: 10.5px;
+      color: #B45309;
+      background: #FFFBEB;
+      border: 1px solid #FDE68A;
+      border-radius: 7px;
+      padding: 3px 7px;
+      margin-top: 4px;
+      font-weight: 700;
+      display: inline-block;
+    }
+    .cart-savings-bar {
+      background: #DCFCE7;
+      color: #166534;
+      border: 1px solid #86EFAC;
+      border-radius: 10px;
+      padding: 7px 11px;
+      font-size: 12.5px;
+      font-weight: 800;
+      margin-bottom: 10px;
+      text-align: center;
+      display: none;
+    }
+
     .footer-note {
       text-align: center;
       font-size: 11.5px;
@@ -1230,9 +1366,12 @@
                 <span class="price-old" id="pm-old" style="display:none;"></span>
               </div>
               <div class="detail-bs" id="pm-bs">Bs. 0,00</div>
+              <div id="pm-vol-active" class="detail-vol-active" style="display:none;"></div>
             </div>
             <span id="pm-badge" style="background:#0B1F3A;color:#FDE68A;font-size:11.5px;font-weight:800;padding:4px 10px;border-radius:999px;"></span>
           </div>
+
+          <div id="pm-vol-tiers" class="vol-tiers-box" style="display:none;"></div>
 
           <div class="detail-block-title">Elige tu variante / talla</div>
           <div id="pm-variants" class="variants-wrap"></div>
@@ -1286,6 +1425,7 @@
       </div>
       <div class="sheet-body" id="cart-body"></div>
       <div class="cart-foot" id="cart-foot" style="display:none;">
+        <div id="cart-savings-bar" class="cart-savings-bar"></div>
         <div class="cart-totals">
           <span style="font-size:14px;font-weight:800;color:#475569;">Monto a cancelar</span>
           <span class="cart-totals-usd" id="cart-total-usd">$0.00</span>
@@ -1318,7 +1458,7 @@
       'Zelle'
     ];
 
-    let catalog = { store: 'SHOPIT', whatsapp: '', bcvRate: 0, updatedAt: '', logo: '', products: [] };
+    let catalog = { store: 'SHOPIT', whatsapp: '', bcvRate: 0, updatedAt: '', logo: '', volumeDiscounts: [], products: [] };
     let selectedCategory = 'ALL';
     let onlyFavorites = false;
     let searchQuery = '';
@@ -1358,6 +1498,72 @@
       const bs = Number(usd || 0) * Number(catalog.bcvRate || 0);
       return 'Bs. ' + bs.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
     }
+
+    function round2(n) {
+      return Math.round((Number(n || 0) + Number.EPSILON) * 100) / 100;
+    }
+
+    function getProductTiers(prod) {
+      if (!prod || prod.volumeDiscount === false) return [];
+      return Array.isArray(catalog.volumeDiscounts) ? catalog.volumeDiscounts : [];
+    }
+
+    function calcVolumePrice(basePrice, totalQtyForProduct, prod) {
+      const base = round2(basePrice);
+      const tiers = getProductTiers(prod);
+      let applied = null;
+      for (const t of tiers) {
+        if (Number(totalQtyForProduct || 0) >= t.minQty) {
+          applied = t;
+        }
+      }
+      if (!applied) {
+        return { baseUnit: base, unitUsd: base, percent: 0, minQty: 1 };
+      }
+      const unitUsd = round2(base * (1 - applied.percent / 100));
+      return { baseUnit: base, unitUsd, percent: applied.percent, minQty: applied.minQty };
+    }
+
+    function getNextVolumeTier(totalQtyForProduct, prod) {
+      const tiers = getProductTiers(prod);
+      for (const t of tiers) {
+        if (Number(totalQtyForProduct || 0) < t.minQty) return t;
+      }
+      return null;
+    }
+
+    function getCartProductQuantities() {
+      const map = {};
+      cart.forEach(it => {
+        map[it.id] = (map[it.id] || 0) + Number(it.qty || 0);
+      });
+      return map;
+    }
+
+    function getCartSummary() {
+      const qtyByProd = getCartProductQuantities();
+      const prodMap = new Map(catalog.products.map(p => [p.id, p]));
+      let totalUsd = 0;
+      let baseTotalUsd = 0;
+      let totalItems = 0;
+
+      const detailed = cart.map((it, idx) => {
+        const prod = prodMap.get(it.id) || { id: it.id, volumeDiscount: it.volumeDiscount !== false, stock: it.maxStock || 99 };
+        const combinedQty = qtyByProd[it.id] || Number(it.qty || 0);
+        const pricing = calcVolumePrice(it.priceUsd, combinedQty, prod);
+        const lineBase = round2(pricing.baseUnit * Number(it.qty || 0));
+        const lineFinal = round2(pricing.unitUsd * Number(it.qty || 0));
+        const lineSavings = round2(Math.max(0, lineBase - lineFinal));
+        totalItems += Number(it.qty || 0);
+        baseTotalUsd = round2(baseTotalUsd + lineBase);
+        totalUsd = round2(totalUsd + lineFinal);
+        return { it, idx, prod, combinedQty, pricing, lineBase, lineFinal, lineSavings };
+      });
+
+      const totalSavings = round2(Math.max(0, baseTotalUsd - totalUsd));
+      return { totalItems, baseTotalUsd, totalUsd, totalSavings, qtyByProd, detailed };
+    }
+
 
     let toastTimer = null;
     function showToast(msg) {
@@ -1476,14 +1682,33 @@
         const res = await fetch('./catalogo.json?t=' + Date.now(), { cache: 'no-store' });
         if (!res.ok) throw new Error('No se pudo cargar catalogo.json');
         const data = await res.json();
+        const rawTiers = Array.isArray(data.volumeDiscounts) ? data.volumeDiscounts : [];
+        const cleanTiers = rawTiers
+          .map(t => ({ minQty: Math.max(2, parseInt(t.minQty, 10) || 0), percent: Math.max(0, Math.min(90, Number(t.percent || 0))) }))
+          .filter(t => t.minQty >= 2 && t.percent > 0)
+          .sort((a, b) => a.minQty - b.minQty);
+
         catalog = {
           store: data.store || 'SHOPIT',
           whatsapp: String(data.whatsapp || '').replace(/\D/g, ''),
           bcvRate: Number(data.bcvRate || 0),
           updatedAt: data.updatedAt || '',
           logo: data.logo || '',
+          volumeDiscounts: cleanTiers,
           products: Array.isArray(data.products) ? data.products : []
         };
+
+        // Sync existing cart items with latest base price and stock from catalog
+        const prodMap = new Map(catalog.products.map(p => [p.id, p]));
+        let cartChanged = false;
+        cart.forEach(it => {
+          const p = prodMap.get(it.id);
+          if (p) {
+            if (Number(it.priceUsd) !== Number(p.priceUsd)) { it.priceUsd = Number(p.priceUsd || 0); cartChanged = true; }
+            it.volumeDiscount = p.volumeDiscount !== false;
+          }
+        });
+        if (cartChanged) saveStorage(STORAGE_CART, cart);
 
         catalog.products = catalog.products.map((p, idx) => ({ ...p, _origIdx: idx }));
         catalog.products.sort((a, b) => {
@@ -1677,6 +1902,12 @@
               ${catalog.bcvRate > 0 ? `<div class="price-bs">${fmtBs(p.priceUsd)}</div>` : ''}
             </div>
             <span class="card-vars-hint">${esc(varHint)}</span>
+            ${(() => {
+              const tiers = getProductTiers(p);
+              if (!tiers.length || Number(p.stock || 0) < 2) return '';
+              const txt = tiers.map(t => `-${t.percent}% (${t.minQty}+)`).join(' · ');
+              return `<span class="card-vol-tag">🏷️ ${esc(txt)}</span>`;
+            })()}
           </div>
         </article>`;
     }
@@ -1738,6 +1969,7 @@
       updateDetailFavBtn();
       renderGallery();
       renderDetailVariants();
+      renderDetailVolumePricing();
       renderRelatedProducts(p);
 
       const ov = document.getElementById('product-overlay');
@@ -1978,6 +2210,7 @@
       if (activeQty > maxSt) activeQty = maxSt;
       document.getElementById('pm-qty').textContent = String(activeQty);
       renderDetailVariants();
+      renderDetailVolumePricing();
     }
 
     function changeDetailQty(delta) {
@@ -1986,6 +2219,90 @@
       const maxSt = Math.max(1, Number((vars[activeVariantIdx] && vars[activeVariantIdx].stock) || 1));
       activeQty = Math.max(1, Math.min(maxSt, activeQty + delta));
       document.getElementById('pm-qty').textContent = String(activeQty);
+      renderDetailVolumePricing();
+    }
+
+    function pickDetailTierQty(targetQty) {
+      if (!activeProduct) return;
+      const vars = getVariants(activeProduct);
+      const maxSt = Math.max(1, Number((vars[activeVariantIdx] && vars[activeVariantIdx].stock) || 1));
+      if (targetQty > maxSt) {
+        activeQty = maxSt;
+        showToast(`Esta variante tiene ${maxSt} disp. Combina con otras tallas/colores en el carrito`);
+      } else {
+        activeQty = Math.max(1, targetQty);
+      }
+      document.getElementById('pm-qty').textContent = String(activeQty);
+      renderDetailVolumePricing();
+    }
+
+    function renderDetailVolumePricing() {
+      if (!activeProduct) return;
+      const p = activeProduct;
+      const tiers = getProductTiers(p);
+      const box = document.getElementById('pm-vol-tiers');
+      const actTag = document.getElementById('pm-vol-active');
+
+      const pricing = calcVolumePrice(p.priceUsd, activeQty, p);
+      document.getElementById('pm-usd').textContent = fmtUsd(pricing.unitUsd);
+      document.getElementById('pm-bs').textContent = catalog.bcvRate > 0 ? fmtBs(pricing.unitUsd) : '';
+
+      const oldEl = document.getElementById('pm-old');
+      if (pricing.percent > 0) {
+        oldEl.textContent = fmtUsd(pricing.baseUnit);
+        oldEl.style.display = 'inline';
+        const ahorroTot = round2((pricing.baseUnit - pricing.unitUsd) * activeQty);
+        actTag.textContent = `🏷️ -${pricing.percent}% aplicado (${activeQty} uds • ahorras ${fmtUsd(ahorroTot)})`;
+        actTag.style.display = 'inline-block';
+      } else {
+        actTag.style.display = 'none';
+        if (p.oldPriceUsd && p.oldPriceUsd > p.priceUsd) {
+          oldEl.textContent = fmtUsd(p.oldPriceUsd);
+          oldEl.style.display = 'inline';
+        } else {
+          oldEl.style.display = 'none';
+        }
+      }
+
+      if (!tiers.length) {
+        box.style.display = 'none';
+        return;
+      }
+
+      box.style.display = 'block';
+      const base = round2(p.priceUsd);
+      const cards = [];
+      const firstMin = tiers[0].minQty;
+      const isBaseActive = activeQty < firstMin;
+      cards.push(`
+        <button type="button" class="vol-tier ${isBaseActive ? 'active' : ''}" onclick="pickDetailTierQty(1)">
+          <span class="vol-tier-qty">1 unidad</span>
+          <span class="vol-tier-price">${fmtUsd(base)}</span>
+          <span class="vol-tier-sub">Precio regular</span>
+        </button>`);
+
+      tiers.forEach((t, idx) => {
+        const nextT = tiers[idx + 1];
+        const rangeLabel = nextT ? `${t.minQty} a ${nextT.minQty - 1} uds` : `${t.minQty}+ uds`;
+        const unitP = round2(base * (1 - t.percent / 100));
+        const isActive = pricing.percent === t.percent && pricing.minQty === t.minQty;
+        cards.push(`
+          <button type="button" class="vol-tier ${isActive ? 'active' : ''}" onclick="pickDetailTierQty(${t.minQty})">
+            <span class="vol-tier-qty">${rangeLabel}</span>
+            <span class="vol-tier-price">${fmtUsd(unitP)}</span>
+            <span class="vol-tier-pill">-${t.percent}% c/u</span>
+          </button>`);
+      });
+
+      const cols = Math.min(3, cards.length);
+      box.innerHTML = `
+        <div class="vol-tiers-head">
+          <span>🏷️ Precios por cantidad (mismo producto)</span>
+        </div>
+        <div class="vol-tiers-grid" style="grid-template-columns:repeat(${cols}, minmax(0, 1fr));">
+          ${cards.join('')}
+        </div>
+        <div class="vol-tiers-note">Puedes combinar tallas o colores de este producto en tu carrito para sumar unidades.</div>`;
     }
 
     function addCurrentToCart() {
@@ -2008,6 +2325,7 @@
           qty: Math.min(maxSt, activeQty),
           maxStock: maxSt,
           priceUsd: Number(activeProduct.priceUsd || 0),
+          volumeDiscount: activeProduct.volumeDiscount !== false,
           image: (activeProduct.images && activeProduct.images[0]) || ''
         });
       }
@@ -2017,6 +2335,7 @@
       showToast(`✅ Agregado: ${activeQty}x ${activeProduct.name}`);
       activeQty = 1;
       document.getElementById('pm-qty').textContent = '1';
+      renderDetailVolumePricing();
     }
 
     function orderSingleProductWhatsApp() {
@@ -2029,7 +2348,9 @@
       const vars = getVariants(activeProduct);
       const chosen = vars[activeVariantIdx] || vars[0];
       const varClean = (chosen && chosen.label ? chosen.label : '').trim();
-      const totalUsd = Number(activeProduct.priceUsd || 0) * Number(activeQty || 1);
+      const pricing = calcVolumePrice(activeProduct.priceUsd, activeQty, activeProduct);
+      const totalUsd = round2(pricing.unitUsd * Number(activeQty || 1));
+      const savingsUsd = round2(Math.max(0, (pricing.baseUnit - pricing.unitUsd) * Number(activeQty || 1)));
 
       const itemLine = varClean
         ? `• ${activeQty}x ${activeProduct.name} — ${varClean}`
@@ -2044,6 +2365,9 @@
       ];
       if (catalog.bcvRate > 0) {
         msgParts.push(`Equivalente en Bs.: ${fmtBs(totalUsd)} (Tasa BCV: Bs. ${catalog.bcvRate.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })})`);
+      }
+      if (pricing.percent > 0 && savingsUsd > 0) {
+        msgParts.push(`🏷️ Descuento por cantidad aplicado: -${pricing.percent}% (ahorras ${fmtUsd(savingsUsd)})`);
       }
       msgParts.push('', 'Quedo atento para confirmar disponibilidad y datos de pago.');
 
@@ -2083,15 +2407,14 @@
     }
 
     function updateCartBadges() {
-      const totalItems = cart.reduce((s, it) => s + Number(it.qty || 0), 0);
-      const totalUsd = cart.reduce((s, it) => s + Number(it.qty || 0) * Number(it.priceUsd || 0), 0);
-
-      document.getElementById('top-cart-count').textContent = String(totalItems);
+      const summary = getCartSummary();
+      document.getElementById('top-cart-count').textContent = String(summary.totalItems);
       const bar = document.getElementById('floating-bar');
-      bar.classList.toggle('show', totalItems > 0);
-      document.getElementById('fl-items').textContent = `${totalItems} producto${totalItems === 1 ? '' : 's'} en tu pedido`;
-      document.getElementById('fl-usd').textContent = fmtUsd(totalUsd);
-      document.getElementById('fl-bs').textContent = catalog.bcvRate > 0 ? fmtBs(totalUsd) : '';
+      bar.classList.toggle('show', summary.totalItems > 0);
+      const savTxt = summary.totalSavings > 0 ? ` • Ahorras ${fmtUsd(summary.totalSavings)}` : '';
+      document.getElementById('fl-items').textContent = `${summary.totalItems} producto${summary.totalItems === 1 ? '' : 's'}${savTxt}`;
+      document.getElementById('fl-usd').textContent = fmtUsd(summary.totalUsd);
+      document.getElementById('fl-bs').textContent = catalog.bcvRate > 0 ? fmtBs(summary.totalUsd) : '';
     }
 
     function openCart() {
@@ -2135,22 +2458,45 @@
       }
 
       foot.style.display = 'block';
-      const totalUsd = cart.reduce((s, it) => s + Number(it.qty || 0) * Number(it.priceUsd || 0), 0);
-      document.getElementById('cart-total-usd').textContent = fmtUsd(totalUsd);
+      const summary = getCartSummary();
+      document.getElementById('cart-total-usd').textContent = fmtUsd(summary.totalUsd);
       document.getElementById('cart-total-bs').textContent = catalog.bcvRate > 0
-        ? `${fmtBs(totalUsd)} (Tasa BCV: Bs. ${catalog.bcvRate.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })})`
+        ? `${fmtBs(summary.totalUsd)} (Tasa BCV: Bs. ${catalog.bcvRate.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })})`
         : '';
 
-      const itemsHtml = cart.map((it, idx) => {
-        const sub = Number(it.priceUsd) * Number(it.qty);
+      const savBar = document.getElementById('cart-savings-bar');
+      if (summary.totalSavings > 0) {
+        savBar.textContent = `🎉 ¡Ahorras ${fmtUsd(summary.totalSavings)} con descuento por cantidad!`;
+        savBar.style.display = 'block';
+      } else {
+        savBar.style.display = 'none';
+      }
+
+      const shownNudgeForProd = new Set();
+      const itemsHtml = summary.detailed.map(({ it, idx, prod, combinedQty, pricing, lineBase, lineFinal }) => {
+        const hasDisc = pricing.percent > 0;
+        let nudgeHtml = '';
+        if (!shownNudgeForProd.has(it.id)) {
+          const nextT = getNextVolumeTier(combinedQty, prod);
+          const totalProdStock = Number(prod.stock || it.maxStock || 0);
+          if (nextT && totalProdStock >= nextT.minQty) {
+            const faltan = nextT.minQty - combinedQty;
+            shownNudgeForProd.add(it.id);
+            nudgeHtml = `<div class="cart-nudge">💡 Agrega ${faltan} más (puedes combinar tallas/colores) para -${nextT.percent}%</div>`;
+          }
+        }
         return `
           <div class="cart-item">
             ${it.image ? `<img class="cart-thumb" src="${esc(it.image)}" alt="" />` : `<div class="cart-thumb" style="display:grid;place-items:center;">📷</div>`}
             <div class="cart-info">
               <div class="cart-item-name">${esc(it.name)}</div>
               <div class="cart-item-var">${esc(it.variant)}</div>
-              <div class="cart-item-price">${fmtUsd(sub)}</div>
-              ${catalog.bcvRate > 0 ? `<div class="cart-item-bs">${fmtBs(sub)}</div>` : ''}
+              <div class="cart-item-price">
+                ${fmtUsd(lineFinal)}
+                ${hasDisc ? `<span class="price-old" style="margin-left:5px;">${fmtUsd(lineBase)}</span><span class="cart-disc-badge">-${pricing.percent}% (${combinedQty} uds)</span>` : ''}
+              </div>
+              ${catalog.bcvRate > 0 ? `<div class="cart-item-bs">${fmtBs(lineFinal)}</div>` : ''}
+              ${nudgeHtml}
             </div>
             <div class="cart-ctrl">
               <div class="mini-qty">
@@ -2221,7 +2567,8 @@
         return;
       }
 
-      const totalUsd = cart.reduce((s, it) => s + Number(it.qty || 0) * Number(it.priceUsd || 0), 0);
+      const summary = getCartSummary();
+      const totalUsd = summary.totalUsd;
 
       const lines = cart.map(it => {
         const varClean = (it.variant || '').trim();
@@ -2240,6 +2587,9 @@
 
       if (catalog.bcvRate > 0) {
         msgParts.push(`Equivalente en Bs.: ${fmtBs(totalUsd)} (Tasa BCV: Bs. ${catalog.bcvRate.toLocaleString('es-VE', { minimumFractionDigits: 2, maximumFractionDigits: 2 })})`);
+      }
+      if (summary.totalSavings > 0) {
+        msgParts.push(`🏷️ Descuento por cantidad aplicado (ahorras ${fmtUsd(summary.totalSavings)})`);
       }
 
       msgParts.push(`📦 Entrega: ${cartDelivery}`);
