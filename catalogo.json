@@ -3,7 +3,17 @@
   "logo": "./fotos/logo_tienda_6b37260068.png",
   "whatsapp": "584125713457",
   "bcvRate": 948.97,
-  "updatedAt": "23/12/2026 10:45 PM",
+  "updatedAt": "24/12/2026 03:25 PM",
+  "volumeDiscounts": [
+    {
+      "minQty": 2,
+      "percent": 5
+    },
+    {
+      "minQty": 6,
+      "percent": 15
+    }
+  ],
   "products": [
     {
       "id": "rodillera-bisagra",
@@ -25,6 +35,7 @@
           "stock": 1
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000032"
     },
     {
@@ -32,7 +43,7 @@
       "sku": "ROD-2-GM",
       "name": "RODILLERA 2 LINEAS GRIS/MORADO",
       "category": "Salud",
-      "priceUsd": 10.97,
+      "priceUsd": 12.0,
       "stock": 1,
       "badge": "Últimas 1",
       "description": "RODILLERA 2 LINEAS GRIS/MORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -43,6 +54,7 @@
           "stock": 1
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000031"
     },
     {
@@ -77,6 +89,7 @@
           "stock": 5
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000030"
     },
     {
@@ -103,6 +116,7 @@
           "stock": 9
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000029"
     },
     {
@@ -133,6 +147,7 @@
           "stock": 25
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000028"
     },
     {
@@ -140,7 +155,7 @@
       "sku": "FAJ",
       "name": "FAJA POST PARTO",
       "category": "Salud",
-      "priceUsd": 13.0,
+      "priceUsd": 16.0,
       "stock": 98,
       "badge": "Disponible",
       "description": "FAJA POST PARTO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -175,8 +190,8 @@
           "stock": 5
         }
       ],
-      "createdAt": "2026-01-01T00:00:000024",
-      "oldPriceUsd": 15.0
+      "volumeDiscount": true,
+      "createdAt": "2026-01-01T00:00:000024"
     },
     {
       "id": "faja-lumbar-6-varillas",
@@ -214,6 +229,7 @@
           "stock": 2
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000023"
     },
     {
@@ -236,6 +252,7 @@
           "stock": 7
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000022"
     },
     {
@@ -243,7 +260,7 @@
       "sku": "FAJ",
       "name": "FAJA INGUINAL DOBLE",
       "category": "Salud",
-      "priceUsd": 22.97,
+      "priceUsd": 23.0,
       "stock": 29,
       "badge": "Disponible",
       "description": "FAJA INGUINAL DOBLE disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -262,6 +279,7 @@
           "stock": 10
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000021"
     },
     {
@@ -269,7 +287,7 @@
       "sku": "FAJ",
       "name": "FAJA EMBARAZO",
       "category": "Salud",
-      "priceUsd": 11.9,
+      "priceUsd": 12.0,
       "stock": 45,
       "badge": "Disponible",
       "description": "FAJA EMBARAZO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -304,6 +322,7 @@
           "stock": 3
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000020"
     },
     {
@@ -311,7 +330,7 @@
       "sku": "COP",
       "name": "CORRECTOR POSTURA NIÑO",
       "category": "Salud",
-      "priceUsd": 14.97,
+      "priceUsd": 15.0,
       "stock": 15,
       "badge": "Disponible",
       "description": "CORRECTOR POSTURA NIÑO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -346,6 +365,7 @@
           "stock": 3
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000019"
     },
     {
@@ -353,7 +373,7 @@
       "sku": "COL",
       "name": "COLLARIN PERFORADO",
       "category": "Salud",
-      "priceUsd": 10.85,
+      "priceUsd": 14.0,
       "stock": 24,
       "badge": "Disponible",
       "description": "COLLARIN PERFORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -376,8 +396,8 @@
           "stock": 3
         }
       ],
-      "createdAt": "2026-01-01T00:00:000018",
-      "oldPriceUsd": 13.97
+      "volumeDiscount": true,
+      "createdAt": "2026-01-01T00:00:000018"
     },
     {
       "id": "top-deportivo-triangulo",
@@ -395,6 +415,7 @@
           "stock": 31
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000017"
     },
     {
@@ -402,7 +423,7 @@
       "sku": "STR",
       "name": "STRAPS GYM",
       "category": "Deporte",
-      "priceUsd": 6.98,
+      "priceUsd": 7.0,
       "stock": 14,
       "badge": "Disponible",
       "description": "STRAPS GYM disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -421,6 +442,7 @@
           "stock": 1
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000016"
     },
     {
@@ -428,7 +450,7 @@
       "sku": "ROT",
       "name": "RODILLERA TORTUGA",
       "category": "Deporte",
-      "priceUsd": 8.97,
+      "priceUsd": 10.0,
       "stock": 378,
       "badge": "Disponible",
       "description": "RODILLERA TORTUGA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -447,6 +469,7 @@
           "stock": 20
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000015"
     },
     {
@@ -454,7 +477,7 @@
       "sku": "ROD",
       "name": "RODILLERA SIN RAYA",
       "category": "Deporte",
-      "priceUsd": 6.87,
+      "priceUsd": 8.0,
       "stock": 157,
       "badge": "Disponible",
       "description": "RODILLERA SIN RAYA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -477,6 +500,7 @@
           "stock": 15
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000014"
     },
     {
@@ -484,7 +508,7 @@
       "sku": "ROD",
       "name": "RODILLERA RAYA BLANCA",
       "category": "Deporte",
-      "priceUsd": 6.87,
+      "priceUsd": 8.0,
       "stock": 116,
       "badge": "Disponible",
       "description": "RODILLERA RAYA BLANCA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -507,6 +531,7 @@
           "stock": 17
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000013"
     },
     {
@@ -514,7 +539,7 @@
       "sku": "PEL-BOX",
       "name": "PELOTA DE BOXEO",
       "category": "Deporte",
-      "priceUsd": 6.97,
+      "priceUsd": 8.0,
       "stock": 34,
       "badge": "Disponible",
       "description": "PELOTA DE BOXEO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -525,6 +550,7 @@
           "stock": 34
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000012"
     },
     {
@@ -532,7 +558,7 @@
       "sku": "MA",
       "name": "MANGA DE VOLEIBOL",
       "category": "Deporte",
-      "priceUsd": 7.97,
+      "priceUsd": 8.0,
       "stock": 10,
       "badge": "Disponible",
       "description": "MANGA DE VOLEIBOL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -547,6 +573,7 @@
           "stock": 3
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000011"
     },
     {
@@ -554,7 +581,7 @@
       "sku": "LEN",
       "name": "LENTES DE NATACION",
       "category": "Deporte",
-      "priceUsd": 10.5,
+      "priceUsd": 12.0,
       "stock": 91,
       "badge": "Disponible",
       "description": "LENTES DE NATACION disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -577,6 +604,7 @@
           "stock": 10
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000010"
     },
     {
@@ -584,7 +612,7 @@
       "sku": "GUX",
       "name": "GUANTE XXX",
       "category": "Deporte",
-      "priceUsd": 6.15,
+      "priceUsd": 7.0,
       "stock": 369,
       "badge": "Disponible",
       "description": "GUANTE XXX disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -615,6 +643,7 @@
           "stock": 19
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000009"
     },
     {
@@ -622,7 +651,7 @@
       "sku": "GUA",
       "name": "GUANTE GRIP",
       "category": "Deporte",
-      "priceUsd": 5.0,
+      "priceUsd": 7.0,
       "stock": 73,
       "badge": "Disponible",
       "description": "GUANTE GRIP disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -641,15 +670,15 @@
           "stock": 13
         }
       ],
-      "createdAt": "2026-01-01T00:00:000008",
-      "oldPriceUsd": 6.0
+      "volumeDiscount": true,
+      "createdAt": "2026-01-01T00:00:000008"
     },
     {
       "id": "guante-cayera",
       "sku": "GUC",
       "name": "GUANTE CAYERA",
       "category": "Deporte",
-      "priceUsd": 7.5,
+      "priceUsd": 8.0,
       "stock": 70,
       "badge": "Disponible",
       "description": "GUANTE CAYERA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -680,15 +709,15 @@
           "stock": 7
         }
       ],
-      "createdAt": "2026-01-01T00:00:000007",
-      "oldPriceUsd": 7.99
+      "volumeDiscount": true,
+      "createdAt": "2026-01-01T00:00:000007"
     },
     {
       "id": "guante-ath",
       "sku": "GU",
       "name": "GUANTE ATH",
       "category": "Deporte",
-      "priceUsd": 10.0,
+      "priceUsd": 13.0,
       "stock": 31,
       "badge": "Disponible",
       "description": "GUANTE ATH disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -707,8 +736,8 @@
           "stock": 2
         }
       ],
-      "createdAt": "2026-01-01T00:00:000006",
-      "oldPriceUsd": 12.97
+      "volumeDiscount": true,
+      "createdAt": "2026-01-01T00:00:000006"
     },
     {
       "id": "bolso-natacion",
@@ -746,6 +775,7 @@
           "stock": 6
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000005"
     },
     {
@@ -753,7 +783,7 @@
       "sku": "SET",
       "name": "SET UÑAS 24 PCS",
       "category": "Belleza",
-      "priceUsd": 12.99,
+      "priceUsd": 14.0,
       "stock": 72,
       "badge": "Disponible",
       "description": "SET UÑAS 24 PCS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -768,6 +798,7 @@
           "stock": 56
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000004"
     },
     {
@@ -775,7 +806,7 @@
       "sku": "COS",
       "name": "PORTA COSMETICO WASHBAG",
       "category": "Belleza",
-      "priceUsd": 10.9,
+      "priceUsd": 12.0,
       "stock": 31,
       "badge": "Disponible",
       "description": "PORTA COSMETICO WASHBAG disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -798,6 +829,7 @@
           "stock": 9
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000003"
     },
     {
@@ -805,7 +837,7 @@
       "sku": "DIA",
       "name": "DIADEMA",
       "category": "Accesorio",
-      "priceUsd": 6.16,
+      "priceUsd": 6.0,
       "stock": 13,
       "badge": "Disponible",
       "description": "DIADEMA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
@@ -828,6 +860,7 @@
           "stock": 3
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000002"
     },
     {
@@ -841,9 +874,11 @@
       "description": "PRUEBA",
       "images": [
         "./fotos/billetera-tarjetero_c773e39cae.jpg",
-        "./fotos/billetera-tarjetero_ebcfe6c0d9.jpg",
-        "./fotos/billetera-tarjetero_ee23a8b1a0.jpg",
-        "./fotos/billetera-tarjetero_ea7c4cf2de.jpg"
+        "./fotos/billetera-tarjetero_d962417f5d.jpg",
+        "./fotos/billetera-tarjetero_e0dad24fca.jpg",
+        "./fotos/billetera-tarjetero_cf94fd767e.jpg",
+        "./fotos/billetera-tarjetero_fd20f76c3c.jpg",
+        "./fotos/billetera-tarjetero_c109bc5cca.jpg"
       ],
       "variants": [
         {
@@ -863,6 +898,7 @@
           "stock": 27
         }
       ],
+      "volumeDiscount": true,
       "createdAt": "2026-01-01T00:00:000001"
     }
   ]
