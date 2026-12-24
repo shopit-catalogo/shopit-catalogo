@@ -1,9 +1,9 @@
 {
   "store": "SHOPIT",
-  "logo": "",
+  "logo": "./fotos/logo_tienda_6b37260068.png",
   "whatsapp": "584125713457",
   "bcvRate": 948.97,
-  "updatedAt": "23/12/2026 10:32 PM",
+  "updatedAt": "23/12/2026 10:34 PM",
   "products": [
     {
       "id": "rodillera-bisagra",
