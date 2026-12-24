@@ -3,7 +3,7 @@
   "logo": "./fotos/logo_tienda_6b37260068.png",
   "whatsapp": "584125713457",
   "bcvRate": 948.97,
-  "updatedAt": "23/12/2026 10:34 PM",
+  "updatedAt": "23/12/2026 10:45 PM",
   "products": [
     {
       "id": "rodillera-bisagra",
@@ -841,8 +841,6 @@
       "description": "PRUEBA",
       "images": [
         "./fotos/billetera-tarjetero_c773e39cae.jpg",
-        "./fotos/billetera-tarjetero_079236417a.jpg",
-        "./fotos/billetera-tarjetero_e8ccf8c463.jpg",
         "./fotos/billetera-tarjetero_ebcfe6c0d9.jpg",
         "./fotos/billetera-tarjetero_ee23a8b1a0.jpg",
         "./fotos/billetera-tarjetero_ea7c4cf2de.jpg"
