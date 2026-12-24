@@ -3,7 +3,7 @@
   "logo": "./fotos/logo_tienda_6b37260068.png",
   "whatsapp": "584125713457",
   "bcvRate": 948.97,
-  "updatedAt": "24/12/2026 03:25 PM",
+  "updatedAt": "24/12/2026 04:17 PM",
   "volumeDiscounts": [
     {
       "minQty": 2,
@@ -24,7 +24,12 @@
       "stock": 7,
       "badge": "Disponible",
       "description": "RODILLERA BISAGRA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/rodillera-bisagra_480481464f.jpg",
+        "./fotos/rodillera-bisagra_c88f616d7b.jpg",
+        "./fotos/rodillera-bisagra_10a52f76b2.jpg",
+        "./fotos/rodillera-bisagra_2e7ec4c150.jpg"
+      ],
       "variants": [
         {
           "label": "M",
@@ -47,7 +52,13 @@
       "stock": 1,
       "badge": "Últimas 1",
       "description": "RODILLERA 2 LINEAS GRIS/MORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/rodillera-2-lineas-gris-morado_961aadc865.jpg",
+        "./fotos/rodillera-2-lineas-gris-morado_14a732b21a.jpg",
+        "./fotos/rodillera-2-lineas-gris-morado_9b94143023.jpg",
+        "./fotos/rodillera-2-lineas-gris-morado_2ba602e5d6.jpg",
+        "./fotos/rodillera-2-lineas-gris-morado_09ddc821c4.jpg"
+      ],
       "variants": [
         {
           "label": "Única",
@@ -66,7 +77,12 @@
       "stock": 37,
       "badge": "Disponible",
       "description": "FERULA TOBILLO BAJA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/ferula-tobillo-baja_4aea152ad6.jpg",
+        "./fotos/ferula-tobillo-baja_4c74720199.jpg",
+        "./fotos/ferula-tobillo-baja_566ccbc13c.jpg",
+        "./fotos/ferula-tobillo-baja_c2ab8662c4.jpg"
+      ],
       "variants": [
         {
           "label": "S • NEGRO",
@@ -101,7 +117,11 @@
       "stock": 24,
       "badge": "Disponible",
       "description": "FERULA TOBILLO ALTA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/ferula-tobillo-alta_3746dac7f6.jpg",
+        "./fotos/ferula-tobillo-alta_5174754129.jpg",
+        "./fotos/ferula-tobillo-alta_cdbddb24f7.jpg"
+      ],
       "variants": [
         {
           "label": "S",
@@ -128,7 +148,13 @@
       "stock": 67,
       "badge": "Disponible",
       "description": "FERULA PULGAR disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/ferula-pulgar_3805507049.jpg",
+        "./fotos/ferula-pulgar_1b91b876a8.jpg",
+        "./fotos/ferula-pulgar_dd4cb73e63.jpg",
+        "./fotos/ferula-pulgar_e1bbc9cf8b.jpg",
+        "./fotos/ferula-pulgar_4a28ef1108.jpg"
+      ],
       "variants": [
         {
           "label": "GRIS",
@@ -159,7 +185,14 @@
       "stock": 98,
       "badge": "Disponible",
       "description": "FAJA POST PARTO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/faja-post-parto_ee1f0a9585.jpg",
+        "./fotos/faja-post-parto_552f508b18.jpg",
+        "./fotos/faja-post-parto_2bf79b8e14.jpg",
+        "./fotos/faja-post-parto_349be44136.jpg",
+        "./fotos/faja-post-parto_dcdd6442d9.jpg",
+        "./fotos/faja-post-parto_62de36d171.jpg"
+      ],
       "variants": [
         {
           "label": "M • PIEL",
@@ -202,7 +235,11 @@
       "stock": 27,
       "badge": "Disponible",
       "description": "FAJA LUMBAR 6 VARILLAS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/faja-lumbar-6-varillas_be3edb152a.jpg",
+        "./fotos/faja-lumbar-6-varillas_e0cfd961a6.jpg",
+        "./fotos/faja-lumbar-6-varillas_f563fa17a2.jpg"
+      ],
       "variants": [
         {
           "label": "S",
@@ -241,7 +278,12 @@
       "stock": 12,
       "badge": "Disponible",
       "description": "FAJA INGUINAL UNILATERAL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/faja-inguinal-unilateral_47c472da33.jpg",
+        "./fotos/faja-inguinal-unilateral_d5dcbbf86f.jpg",
+        "./fotos/faja-inguinal-unilateral_3b1a05d790.jpg",
+        "./fotos/faja-inguinal-unilateral_4104cac798.jpg"
+      ],
       "variants": [
         {
           "label": "BLANCO",
@@ -264,7 +306,11 @@
       "stock": 29,
       "badge": "Disponible",
       "description": "FAJA INGUINAL DOBLE disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/faja-inguinal-doble_820b05ec6a.jpg",
+        "./fotos/faja-inguinal-doble_5dade343f4.jpg",
+        "./fotos/faja-inguinal-doble_b8bae9f83a.jpg"
+      ],
       "variants": [
         {
           "label": "M",
@@ -291,7 +337,12 @@
       "stock": 45,
       "badge": "Disponible",
       "description": "FAJA EMBARAZO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/faja-embarazo_f51b5d7159.jpg",
+        "./fotos/faja-embarazo_1c8760e992.jpg",
+        "./fotos/faja-embarazo_8f4fc2e2b0.jpg",
+        "./fotos/faja-embarazo_8c98877361.jpg"
+      ],
       "variants": [
         {
           "label": "M • NEGRO",
@@ -334,7 +385,12 @@
       "stock": 15,
       "badge": "Disponible",
       "description": "CORRECTOR POSTURA NIÑO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/corrector-postura-nino_fb6b86a4c2.jpg",
+        "./fotos/corrector-postura-nino_016791c579.jpg",
+        "./fotos/corrector-postura-nino_3e2f1966c9.jpg",
+        "./fotos/corrector-postura-nino_e2cb51fe66.jpg"
+      ],
       "variants": [
         {
           "label": "S • AZUL",
@@ -377,7 +433,14 @@
       "stock": 24,
       "badge": "Disponible",
       "description": "COLLARIN PERFORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/collarin-perforado_93aac41560.jpg",
+        "./fotos/collarin-perforado_150d2bf17c.jpg",
+        "./fotos/collarin-perforado_891365966e.jpg",
+        "./fotos/collarin-perforado_df44743511.jpg",
+        "./fotos/collarin-perforado_1342c93481.jpg",
+        "./fotos/collarin-perforado_074cc95985.jpg"
+      ],
       "variants": [
         {
           "label": "AZUL",
@@ -427,7 +490,14 @@
       "stock": 14,
       "badge": "Disponible",
       "description": "STRAPS GYM disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/straps-gym_aad7b67a94.jpg",
+        "./fotos/straps-gym_ba3e1a54d5.jpg",
+        "./fotos/straps-gym_fa4467d3a6.jpg",
+        "./fotos/straps-gym_66a8f1c126.jpg",
+        "./fotos/straps-gym_262718e2d9.jpg",
+        "./fotos/straps-gym_ed4a36f963.jpg"
+      ],
       "variants": [
         {
           "label": "NEGRO",
@@ -454,7 +524,12 @@
       "stock": 378,
       "badge": "Disponible",
       "description": "RODILLERA TORTUGA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/rodillera-tortuga_3c8d6b16e5.jpg",
+        "./fotos/rodillera-tortuga_de44426b7f.jpg",
+        "./fotos/rodillera-tortuga_fadb928fd6.jpg",
+        "./fotos/rodillera-tortuga_54bd035e3a.jpg"
+      ],
       "variants": [
         {
           "label": "XS",
@@ -481,7 +556,12 @@
       "stock": 157,
       "badge": "Disponible",
       "description": "RODILLERA SIN RAYA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/rodillera-sin-raya_a9c60d9568.jpg",
+        "./fotos/rodillera-sin-raya_dbd5c897de.jpg",
+        "./fotos/rodillera-sin-raya_df6650305a.jpg",
+        "./fotos/rodillera-sin-raya_3680c50108.jpg"
+      ],
       "variants": [
         {
           "label": "XXS",
@@ -512,7 +592,12 @@
       "stock": 116,
       "badge": "Disponible",
       "description": "RODILLERA RAYA BLANCA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/rodillera-raya-blanca_d1f322e93d.jpg",
+        "./fotos/rodillera-raya-blanca_b606941a30.jpg",
+        "./fotos/rodillera-raya-blanca_53311d7588.jpg",
+        "./fotos/rodillera-raya-blanca_3680c50108.jpg"
+      ],
       "variants": [
         {
           "label": "XXS",
@@ -543,7 +628,10 @@
       "stock": 34,
       "badge": "Disponible",
       "description": "PELOTA DE BOXEO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/pelota-de-boxeo_17c287c8f5.jpg",
+        "./fotos/pelota-de-boxeo_81b1ff8e4f.jpg"
+      ],
       "variants": [
         {
           "label": "Única",
@@ -562,7 +650,12 @@
       "stock": 10,
       "badge": "Disponible",
       "description": "MANGA DE VOLEIBOL disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/manga-de-voleibol_879ba97b66.jpg",
+        "./fotos/manga-de-voleibol_76c90be5b3.jpg",
+        "./fotos/manga-de-voleibol_f7f6cffc42.jpg",
+        "./fotos/manga-de-voleibol_ad12fb2571.jpg"
+      ],
       "variants": [
         {
           "label": "S",
@@ -585,7 +678,13 @@
       "stock": 91,
       "badge": "Disponible",
       "description": "LENTES DE NATACION disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/lentes-de-natacion_09d2e21238.jpg",
+        "./fotos/lentes-de-natacion_eba2d5c783.jpg",
+        "./fotos/lentes-de-natacion_13e8f3fcff.jpg",
+        "./fotos/lentes-de-natacion_724d671783.jpg",
+        "./fotos/lentes-de-natacion_40154b3c3f.jpg"
+      ],
       "variants": [
         {
           "label": "AZUL",
@@ -616,7 +715,12 @@
       "stock": 369,
       "badge": "Disponible",
       "description": "GUANTE XXX disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/guante-xxx_64ef93bb0f.jpg",
+        "./fotos/guante-xxx_f9b28f9867.jpg",
+        "./fotos/guante-xxx_37f359dbe9.jpg",
+        "./fotos/guante-xxx_17132c699f.jpg"
+      ],
       "variants": [
         {
           "label": "M • AZUL",
@@ -655,7 +759,15 @@
       "stock": 73,
       "badge": "Disponible",
       "description": "GUANTE GRIP disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/guante-grip_c813bfde43.jpg",
+        "./fotos/guante-grip_1d9c9c50fa.jpg",
+        "./fotos/guante-grip_03f8318208.jpg",
+        "./fotos/guante-grip_b00782fccd.jpg",
+        "./fotos/guante-grip_e4b9509d40.jpg",
+        "./fotos/guante-grip_21c53e47de.jpg",
+        "./fotos/guante-grip_12c36cecff.jpg"
+      ],
       "variants": [
         {
           "label": "GRIS",
@@ -682,7 +794,14 @@
       "stock": 70,
       "badge": "Disponible",
       "description": "GUANTE CAYERA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/guante-cayera_65e30d0343.jpg",
+        "./fotos/guante-cayera_149ab2aa72.jpg",
+        "./fotos/guante-cayera_12edbbb41b.jpg",
+        "./fotos/guante-cayera_0d822c5704.jpg",
+        "./fotos/guante-cayera_9931d9884f.jpg",
+        "./fotos/guante-cayera_4406c22832.jpg"
+      ],
       "variants": [
         {
           "label": "S • AZUL",
@@ -721,7 +840,16 @@
       "stock": 31,
       "badge": "Disponible",
       "description": "GUANTE ATH disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/guante-ath_3920ce14ee.jpg",
+        "./fotos/guante-ath_f5240ee4bc.jpg",
+        "./fotos/guante-ath_b615a2da9d.jpg",
+        "./fotos/guante-ath_386e833b48.jpg",
+        "./fotos/guante-ath_c86a5f5c10.jpg",
+        "./fotos/guante-ath_429598a9be.jpg",
+        "./fotos/guante-ath_095b683d59.jpg",
+        "./fotos/guante-ath_d3537cc17d.jpg"
+      ],
       "variants": [
         {
           "label": "S • GRIS/BLANCO",
@@ -748,7 +876,15 @@
       "stock": 31,
       "badge": "Disponible",
       "description": "BOLSO NATACION disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/bolso-natacion_b5732a5567.jpg",
+        "./fotos/bolso-natacion_3bb12c8ca8.jpg",
+        "./fotos/bolso-natacion_bb4abb895d.jpg",
+        "./fotos/bolso-natacion_8e472ec8a8.jpg",
+        "./fotos/bolso-natacion_fb8a179ed2.jpg",
+        "./fotos/bolso-natacion_ab7112730e.jpg",
+        "./fotos/bolso-natacion_fdf0e991fb.jpg"
+      ],
       "variants": [
         {
           "label": "AMARILLO",
@@ -787,7 +923,19 @@
       "stock": 72,
       "badge": "Disponible",
       "description": "SET UÑAS 24 PCS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/set-unas-24-pcs_96ebf2b31f.jpg",
+        "./fotos/set-unas-24-pcs_c5479f3c87.jpg",
+        "./fotos/set-unas-24-pcs_d7f809be02.jpg",
+        "./fotos/set-unas-24-pcs_1653656c18.jpg",
+        "./fotos/set-unas-24-pcs_8ac5a95a43.jpg",
+        "./fotos/set-unas-24-pcs_d010f11f37.jpg",
+        "./fotos/set-unas-24-pcs_b56ceac8fd.jpg",
+        "./fotos/set-unas-24-pcs_b0e2f0297e.jpg",
+        "./fotos/set-unas-24-pcs_03c8c6f22b.jpg",
+        "./fotos/set-unas-24-pcs_b99d12cbf5.jpg",
+        "./fotos/set-unas-24-pcs_e2f94d5170.jpg"
+      ],
       "variants": [
         {
           "label": "NEGRO",
@@ -810,7 +958,13 @@
       "stock": 31,
       "badge": "Disponible",
       "description": "PORTA COSMETICO WASHBAG disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/porta-cosmetico-washbag_e27e4c46dd.jpg",
+        "./fotos/porta-cosmetico-washbag_fdcc074c10.jpg",
+        "./fotos/porta-cosmetico-washbag_40bdc110df.jpg",
+        "./fotos/porta-cosmetico-washbag_1c4878cd48.jpg",
+        "./fotos/porta-cosmetico-washbag_ba6713a18f.jpg"
+      ],
       "variants": [
         {
           "label": "AZUL",
@@ -841,7 +995,9 @@
       "stock": 13,
       "badge": "Disponible",
       "description": "DIADEMA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/diadema_9a4dc41d5a.jpg"
+      ],
       "variants": [
         {
           "label": "AZUL",
