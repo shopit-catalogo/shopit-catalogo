@@ -2,8 +2,8 @@
   "store": "SHOPIT",
   "logo": "./fotos/logo_tienda_6b37260068.png",
   "whatsapp": "584125713457",
-  "bcvRate": 948.97,
-  "updatedAt": "24/12/2026 05:50 PM",
+  "bcvRate": 950.65,
+  "updatedAt": "30/12/2026 10:37 PM",
   "volumeDiscounts": [
     {
       "minQty": 2,
@@ -44,37 +44,12 @@
       "createdAt": "2026-01-01T00:00:000032"
     },
     {
-      "id": "rodillera-2-lineas-gris-morado",
-      "sku": "ROD-2-GM",
-      "name": "RODILLERA 2 LINEAS GRIS/MORADO",
-      "category": "Salud",
-      "priceUsd": 12.0,
-      "stock": 1,
-      "badge": "Últimas 1",
-      "description": "RODILLERA 2 LINEAS GRIS/MORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [
-        "./fotos/rodillera-2-lineas-gris-morado_961aadc865.jpg",
-        "./fotos/rodillera-2-lineas-gris-morado_14a732b21a.jpg",
-        "./fotos/rodillera-2-lineas-gris-morado_9b94143023.jpg",
-        "./fotos/rodillera-2-lineas-gris-morado_2ba602e5d6.jpg",
-        "./fotos/rodillera-2-lineas-gris-morado_09ddc821c4.jpg"
-      ],
-      "variants": [
-        {
-          "label": "Única",
-          "stock": 1
-        }
-      ],
-      "volumeDiscount": true,
-      "createdAt": "2026-01-01T00:00:000031"
-    },
-    {
       "id": "ferula-tobillo-baja",
       "sku": "FER",
       "name": "FERULA TOBILLO BAJA",
       "category": "Salud",
       "priceUsd": 16.0,
-      "stock": 37,
+      "stock": 34,
       "badge": "Disponible",
       "description": "FERULA TOBILLO BAJA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -94,11 +69,11 @@
         },
         {
           "label": "M • NEGRO",
-          "stock": 10
+          "stock": 9
         },
         {
           "label": "L • NEGRO",
-          "stock": 14
+          "stock": 12
         },
         {
           "label": "XL • GRIS",
@@ -177,6 +152,27 @@
       "createdAt": "2026-01-01T00:00:000028"
     },
     {
+      "id": "ferula-dedo",
+      "sku": "FER-DE-NEG",
+      "name": "FERULA DEDO",
+      "category": "Salud",
+      "priceUsd": 7.0,
+      "stock": 14,
+      "badge": "Disponible",
+      "description": "FERULA DEDO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/ferula-dedo_c3bbf51ae0.jpg"
+      ],
+      "variants": [
+        {
+          "label": "NEGRO",
+          "stock": 14
+        }
+      ],
+      "volumeDiscount": true,
+      "createdAt": "2026-01-01T00:00:000025"
+    },
+    {
       "id": "faja-post-parto",
       "sku": "FAJ",
       "name": "FAJA POST PARTO",
@@ -232,7 +228,7 @@
       "name": "FAJA LUMBAR 6 VARILLAS",
       "category": "Salud",
       "priceUsd": 22.0,
-      "stock": 27,
+      "stock": 26,
       "badge": "Disponible",
       "description": "FAJA LUMBAR 6 VARILLAS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -247,7 +243,7 @@
         },
         {
           "label": "M",
-          "stock": 4
+          "stock": 3
         },
         {
           "label": "L",
@@ -430,7 +426,7 @@
       "name": "COLLARIN PERFORADO",
       "category": "Salud",
       "priceUsd": 14.0,
-      "stock": 24,
+      "stock": 22,
       "badge": "Disponible",
       "description": "COLLARIN PERFORADO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -452,7 +448,7 @@
         },
         {
           "label": "NEGRO",
-          "stock": 8
+          "stock": 6
         },
         {
           "label": "ROSA",
@@ -471,7 +467,9 @@
       "stock": 31,
       "badge": "Disponible",
       "description": "TOP DEPORTIVO TRIANGULO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
-      "images": [],
+      "images": [
+        "./fotos/top-deportivo-triangulo_c93f969093.jpg"
+      ],
       "variants": [
         {
           "label": "Única",
@@ -487,7 +485,7 @@
       "name": "STRAPS GYM",
       "category": "Deporte",
       "priceUsd": 7.0,
-      "stock": 14,
+      "stock": 12,
       "badge": "Disponible",
       "description": "STRAPS GYM disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -500,12 +498,8 @@
       ],
       "variants": [
         {
-          "label": "NEGRO",
-          "stock": 1
-        },
-        {
           "label": "ROJO",
-          "stock": 12
+          "stock": 11
         },
         {
           "label": "ROSADO",
@@ -521,7 +515,7 @@
       "name": "RODILLERA TORTUGA",
       "category": "Deporte",
       "priceUsd": 10.0,
-      "stock": 378,
+      "stock": 375,
       "badge": "Disponible",
       "description": "RODILLERA TORTUGA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -533,11 +527,11 @@
       "variants": [
         {
           "label": "XS",
-          "stock": 226
+          "stock": 224
         },
         {
           "label": "S",
-          "stock": 132
+          "stock": 131
         },
         {
           "label": "M",
@@ -625,7 +619,7 @@
       "name": "PELOTA DE BOXEO",
       "category": "Deporte",
       "priceUsd": 8.0,
-      "stock": 34,
+      "stock": 33,
       "badge": "Disponible",
       "description": "PELOTA DE BOXEO disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -635,7 +629,7 @@
       "variants": [
         {
           "label": "Única",
-          "stock": 34
+          "stock": 33
         }
       ],
       "volumeDiscount": true,
@@ -712,7 +706,7 @@
       "name": "GUANTE XXX",
       "category": "Deporte",
       "priceUsd": 7.0,
-      "stock": 369,
+      "stock": 368,
       "badge": "Disponible",
       "description": "GUANTE XXX disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -744,7 +738,7 @@
         },
         {
           "label": "XL • NEGRO",
-          "stock": 19
+          "stock": 18
         }
       ],
       "volumeDiscount": true,
@@ -756,7 +750,7 @@
       "name": "GUANTE GRIP",
       "category": "Deporte",
       "priceUsd": 7.0,
-      "stock": 73,
+      "stock": 69,
       "badge": "Disponible",
       "description": "GUANTE GRIP disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -775,7 +769,7 @@
         },
         {
           "label": "NEGRO",
-          "stock": 48
+          "stock": 44
         },
         {
           "label": "ROSA",
@@ -920,7 +914,7 @@
       "name": "SET UÑAS 24 PCS",
       "category": "Belleza",
       "priceUsd": 14.0,
-      "stock": 72,
+      "stock": 71,
       "badge": "Disponible",
       "description": "SET UÑAS 24 PCS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -939,7 +933,7 @@
       "variants": [
         {
           "label": "NEGRO",
-          "stock": 16
+          "stock": 15
         },
         {
           "label": "ROJO",
@@ -955,7 +949,7 @@
       "name": "PORTA COSMETICO WASHBAG",
       "category": "Belleza",
       "priceUsd": 12.0,
-      "stock": 31,
+      "stock": 30,
       "badge": "Disponible",
       "description": "PORTA COSMETICO WASHBAG disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
       "images": [
@@ -972,7 +966,7 @@
         },
         {
           "label": "BLANCO",
-          "stock": 9
+          "stock": 8
         },
         {
           "label": "NEGRO",
@@ -1025,7 +1019,7 @@
       "name": "BILLETERA TARJETERO",
       "category": "Accesorio",
       "priceUsd": 17.0,
-      "stock": 133,
+      "stock": 130,
       "badge": "Disponible",
       "description": "PRUEBA",
       "images": [
@@ -1039,11 +1033,11 @@
       "variants": [
         {
           "label": "AZUL",
-          "stock": 23
+          "stock": 21
         },
         {
           "label": "NARANJA",
-          "stock": 44
+          "stock": 43
         },
         {
           "label": "NEGRO",
