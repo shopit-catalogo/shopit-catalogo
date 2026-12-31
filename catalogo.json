@@ -3,7 +3,7 @@
   "logo": "./fotos/logo_tienda_6b37260068.png",
   "whatsapp": "584125713457",
   "bcvRate": 950.65,
-  "updatedAt": "30/12/2026 10:40 PM",
+  "updatedAt": "30/12/2026 11:02 PM",
   "volumeDiscounts": [
     {
       "minQty": 2,
@@ -15,6 +15,103 @@
     }
   ],
   "products": [
+    {
+      "id": "rodillera-2-lineas-gris-rosa",
+      "sku": "ROD-2-GR",
+      "name": "RODILLERA 2 LINEAS GRIS/ROSA",
+      "category": "Salud",
+      "priceUsd": 12.0,
+      "stock": 1,
+      "badge": "Últimas 1",
+      "description": "RODILLERA 2 LINEAS GRIS/ROSA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "Única",
+          "stock": 1
+        }
+      ],
+      "volumeDiscount": true,
+      "createdAt": "2026-12-30T23:00:40.0002"
+    },
+    {
+      "id": "ferula-muneca-izquierda",
+      "sku": "FM",
+      "name": "FERULA MUÑECA IZQUIERDA",
+      "category": "Salud",
+      "priceUsd": 12.0,
+      "stock": 56,
+      "badge": "Disponible",
+      "description": "FERULA MUÑECA IZQUIERDA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S • PIEL",
+          "stock": 2
+        },
+        {
+          "label": "M • GRIS",
+          "stock": 10
+        },
+        {
+          "label": "M • NEGRO",
+          "stock": 25
+        },
+        {
+          "label": "M • PIEL",
+          "stock": 6
+        },
+        {
+          "label": "L • GRIS",
+          "stock": 1
+        },
+        {
+          "label": "L • NEGRO",
+          "stock": 10
+        },
+        {
+          "label": "L • PIEL",
+          "stock": 2
+        }
+      ],
+      "volumeDiscount": true,
+      "createdAt": "2026-12-30T23:00:40.0001"
+    },
+    {
+      "id": "ferula-muneca-derecha",
+      "sku": "FM",
+      "name": "FERULA MUÑECA DERECHA",
+      "category": "Salud",
+      "priceUsd": 12.0,
+      "stock": 35,
+      "badge": "Disponible",
+      "description": "FERULA MUÑECA DERECHA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [],
+      "variants": [
+        {
+          "label": "S • GRIS",
+          "stock": 2
+        },
+        {
+          "label": "S • PIEL",
+          "stock": 2
+        },
+        {
+          "label": "M • GRIS",
+          "stock": 10
+        },
+        {
+          "label": "M • NEGRO",
+          "stock": 14
+        },
+        {
+          "label": "L • PIEL",
+          "stock": 7
+        }
+      ],
+      "volumeDiscount": true,
+      "createdAt": "2026-12-30T23:00:40.0000"
+    },
     {
       "id": "rodillera-bisagra",
       "sku": "ROD",
