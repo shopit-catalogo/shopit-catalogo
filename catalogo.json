@@ -3,7 +3,7 @@
   "logo": "./fotos/logo_tienda_6b37260068.png",
   "whatsapp": "584125713457",
   "bcvRate": 950.65,
-  "updatedAt": "30/12/2026 11:13 PM",
+  "updatedAt": "30/12/2026 11:57 PM",
   "volumeDiscounts": [
     {
       "minQty": 2,
@@ -15,6 +15,97 @@
     }
   ],
   "products": [
+    {
+      "id": "rodillera-2-lineas",
+      "sku": "ROD-2-GR",
+      "name": "RODILLERA 2 LINEAS",
+      "category": "Salud",
+      "priceUsd": 12.0,
+      "stock": 1,
+      "badge": "Últimas 1",
+      "description": "RODILLERA 2 LINEAS disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/rodillera-2-lineas_961aadc865.jpg",
+        "./fotos/rodillera-2-lineas_14a732b21a.jpg",
+        "./fotos/rodillera-2-lineas_9b94143023.jpg",
+        "./fotos/rodillera-2-lineas_f84a91a5aa.jpg",
+        "./fotos/rodillera-2-lineas_2ba602e5d6.jpg",
+        "./fotos/rodillera-2-lineas_09ddc821c4.jpg"
+      ],
+      "variants": [
+        {
+          "label": "GRIS/ROSA",
+          "stock": 1
+        }
+      ],
+      "volumeDiscount": true,
+      "createdAt": "2026-12-30T23:49:23.0000"
+    },
+    {
+      "id": "ferula-muneca",
+      "sku": "FM",
+      "name": "FERULA MUÑECA",
+      "category": "Salud",
+      "priceUsd": 12.0,
+      "stock": 91,
+      "badge": "Disponible",
+      "description": "FERULA MUÑECA disponible en SHOPIT. Envíos nacionales por MRW, Zoom y Tealca.",
+      "images": [
+        "./fotos/ferula-muneca_9ac17ad395.jpg"
+      ],
+      "variants": [
+        {
+          "label": "S • DERECHA • GRIS",
+          "stock": 2
+        },
+        {
+          "label": "S • DERECHA • PIEL",
+          "stock": 2
+        },
+        {
+          "label": "S • IZQUIERDA • PIEL",
+          "stock": 2
+        },
+        {
+          "label": "M • DERECHA • GRIS",
+          "stock": 10
+        },
+        {
+          "label": "M • DERECHA • NEGRO",
+          "stock": 14
+        },
+        {
+          "label": "M • IZQUIERDA • GRIS",
+          "stock": 10
+        },
+        {
+          "label": "M • IZQUIERDA • NEGRO",
+          "stock": 25
+        },
+        {
+          "label": "M • IZQUIERDA • PIEL",
+          "stock": 6
+        },
+        {
+          "label": "L • DERECHA • PIEL",
+          "stock": 7
+        },
+        {
+          "label": "L • IZQUIERDA • GRIS",
+          "stock": 1
+        },
+        {
+          "label": "L • IZQUIERDA • NEGRO",
+          "stock": 10
+        },
+        {
+          "label": "L • IZQUIERDA • PIEL",
+          "stock": 2
+        }
+      ],
+      "volumeDiscount": true,
+      "createdAt": "2026-12-30T23:33:31.0000"
+    },
     {
       "id": "rodillera-bisagra",
       "sku": "ROD",
